@@ -1,0 +1,37 @@
+name: Monitor journal sources
+on:
+  schedule:
+    - cron: '23 13 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: journal-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Test data and monitor behavior
+        run: python3 -m unittest discover -s tests
+      - name: Sync the published directory and check official pages
+        run: python3 scripts/check_sources.py --sync
+      - name: Preserve reports and snapshots
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md JOURNALS.md data snapshots tracking
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record journal source checks and directory snapshot'
+            git push
+          fi
+      - name: Open or refresh the dated review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/publish_review_issue.py --repo "$GITHUB_REPOSITORY"

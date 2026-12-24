@@ -1,0 +1,31 @@
+name: Journal correction or new opportunity
+description: Suggest a verified change or another undergraduate journal.
+title: 'Journal update: '
+body:
+  - type: input
+    id: journal
+    attributes:
+      label: Journal name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official submission page
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed or should be added?
+      description: Include the deadline's year and time zone and any outside-student or graduation restrictions.
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Date you checked the official source
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true

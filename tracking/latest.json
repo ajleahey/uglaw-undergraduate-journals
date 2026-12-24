@@ -1,0 +1,450 @@
+{
+  "run_at": "2026-12-24T16:40:40+00:00",
+  "published_data_url": "https://uglaw.1jd.org/ugjournals/journals.json",
+  "website_sync": {
+    "requested": true,
+    "status": "ok",
+    "http_status": 200,
+    "directory_changed": true
+  },
+  "editorial_snapshot_checked_at": "2026-12-23",
+  "journals": 23,
+  "sources_checked": 36,
+  "observations": [
+    {
+      "url": "https://ajuronline.org/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ajuronline.org/",
+      "title": "Home - American Journal of Undergraduate Research",
+      "text_characters": 1854,
+      "fingerprint": "f94024ffbbdbf1c58d733d0ccb1ceb61d4cd45cdbb89c3baba62e5bed8e278ab",
+      "change": "baseline"
+    },
+    {
+      "url": "https://ajuronline.org/qa/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ajuronline.org/qa/",
+      "title": "Q&A - American Journal of Undergraduate Research",
+      "text_characters": 11076,
+      "fingerprint": "32ae9eb819874ecb75d5cbfe1cfc3f92fe159f0ca7b9fcc35d435d206b002598",
+      "change": "baseline"
+    },
+    {
+      "url": "https://ajuronline.org/submissions/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ajuronline.org/submissions/",
+      "title": "AJUR submission guidelines",
+      "text_characters": 8878,
+      "fingerprint": "a755b955c8a616335f678107d125025f00aadd427393853ebd5c682f1626b20a",
+      "change": "baseline"
+    },
+    {
+      "url": "https://amherstlawreview.wordpress.com/format-guidelines/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://amherstlawreview.wordpress.com/format-guidelines/",
+      "title": "Format Guidelines – Amherst College Law Review",
+      "text_characters": 1481,
+      "fingerprint": "5c7a2d75a8516ebcd0bd5c7a16c27ef456c1716779f000dd726ce76d9449b9e4",
+      "change": "baseline"
+    },
+    {
+      "url": "https://blogs.webster.edu/humanrights/call-for-papers/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://blogs.webster.edu/humanrights/call-for-papers/",
+      "title": "Call for Papers | Righting Wrongs",
+      "text_characters": 3495,
+      "fingerprint": "9020e55affb8da595a58b4d0adffd10c7e153153b6f4209ca8762a26a25713a8",
+      "change": "baseline"
+    },
+    {
+      "url": "https://brownapriori.org/submission",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://brownapriori.org/submission",
+      "title": "Submission | A Priori",
+      "text_characters": 2820,
+      "fingerprint": "58e016c34c286457510415706a01a8705ce3bd1dd25042e8ce2408227234cb8e",
+      "change": "baseline"
+    },
+    {
+      "url": "https://econ.georgetown.edu/ug_opportunities/amherst-college-law-review-call-for-submissions/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://econ.georgetown.edu/ug_opportunities/amherst-college-law-review-call-for-submissions/",
+      "title": "Amherst College Law Review — Call for Submissions | Department of Economics | Georgetown University",
+      "text_characters": 762,
+      "fingerprint": "a67e959de0f25c0c11f79c642fd57802a47eaa313abe24c55693a6f5bbf98aed",
+      "change": "baseline"
+    },
+    {
+      "url": "https://johnjayulr.org/submissions/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://johnjayulr.org/submissions/",
+      "title": "Submissions – The John Jay Undergraduate Law Review",
+      "text_characters": 6018,
+      "fingerprint": "d5c6b2454616d0d99bb5773751e1b587d4632d10011490c289cbd57b147612ce",
+      "change": "baseline"
+    },
+    {
+      "url": "https://jurh.net/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://jurh.net/",
+      "title": "JURH – Journal of Undergraduate Research in the Humanities",
+      "text_characters": 272,
+      "fingerprint": "82a8fcf0428effbc0989469669fdc91834005e3b3adce4b72ffcb73683a97c8d",
+      "change": "baseline"
+    },
+    {
+      "url": "https://jurh.net/submission-information-guidelines/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://jurh.net/submission-information-guidelines/",
+      "title": "Submissions – JURH",
+      "text_characters": 192,
+      "fingerprint": "b3e00bc0c3e3f5e414928670b1ba1be978ffbccc4daf51e742fc21d2ed14f290",
+      "change": "baseline"
+    },
+    {
+      "url": "https://penn.manifoldapp.org/journals/foundations",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://penn.manifoldapp.org/journals/foundations",
+      "title": "Foundations | Manifold Scholarship",
+      "text_characters": 18957,
+      "fingerprint": "1893f0810f1ced97518fa3f5b3d4163cbec8a7dc4006115ed6a6bfd7b84304fa",
+      "change": "baseline"
+    },
+    {
+      "url": "https://philosophy.ucla.edu/undergraduate/meditations-journal/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://philosophy.ucla.edu/undergraduate/meditations-journal/",
+      "title": "Meditations Journal - Department of Philosophy - UCLA",
+      "text_characters": 6183,
+      "fingerprint": "bc94de41b2dba5a11fbb3caeb7edb8056d5bec3988b4121f1e383e46870a7227",
+      "change": "baseline"
+    },
+    {
+      "url": "https://pisigmaalpha.org/psa-journal-home/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://pisigmaalpha.org/psa-journal-home/",
+      "title": "PSA Journal Home – Pi Sigma Alpha",
+      "text_characters": 1432,
+      "fingerprint": "78686e7ea385dd768af194b9dece05ad1b8d9c30dbc7c236c17a96e7ece8ce27",
+      "change": "baseline"
+    },
+    {
+      "url": "https://prelaw.brown.edu/opportunities",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://prelaw.brown.edu/opportunities",
+      "title": "Opportunities | Pre-Law Advising | Brown University",
+      "text_characters": 7827,
+      "fingerprint": "5520654c9c52d1b04033302384e528c10ec9e4fc6c2d0e5ea53b7e70828d67a5",
+      "change": "baseline"
+    },
+    {
+      "url": "https://prometheus.students.jh.edu/?page_id=192",
+      "status": "error",
+      "http_status": 403,
+      "detail": "HTTP 403; manual browser check needed.",
+      "change": "unavailable"
+    },
+    {
+      "url": "https://prometheus.students.jh.edu/?page_id=241",
+      "status": "error",
+      "http_status": 403,
+      "detail": "HTTP 403; manual browser check needed.",
+      "change": "unavailable"
+    },
+    {
+      "url": "https://reinventionjournal.org/index.php/reinvention/about/submissions",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://reinventionjournal.org/index.php/reinvention/about/submissions",
+      "title": "Submissions | Reinvention an International Journal of Undergraduate Research",
+      "text_characters": 11655,
+      "fingerprint": "f8b369577fb0a657e07d0243bc0a170d99295d05ba78b7fea33577fd589cfb57",
+      "change": "baseline"
+    },
+    {
+      "url": "https://sites.rutgers.edu/proteusjournal/submission-guidelines/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://sites.rutgers.edu/proteusjournal/submission-guidelines/",
+      "title": "Submission Guidelines - Proteus: The Rutgers Comp Lit Undergraduate Journal",
+      "text_characters": 1882,
+      "fingerprint": "e6fc91b41db218f80a2d4b0d2b5035ae41d0774c93e68133893dae1374f0c4d7",
+      "change": "baseline"
+    },
+    {
+      "url": "https://ulrfsu.org/external-submissions/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://ulrfsu.org/external-submissions/",
+      "title": "External Submissions – Undergraduate Law Review at Florida State University",
+      "text_characters": 1202,
+      "fingerprint": "6bf0f1b63c422f4cefc11238d084440739d637108297bade0176bece9ed45ea1",
+      "change": "baseline"
+    },
+    {
+      "url": "https://undergraduatelawreview.org/submit",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://undergraduatelawreview.org/submit",
+      "title": "Call for Notes — National Undergraduate Law Review",
+      "text_characters": 5034,
+      "fingerprint": "816da44752120548e181bbb5edb52cc92c1139c5afd5962ad777f8c0ef9e1bef",
+      "change": "baseline"
+    },
+    {
+      "url": "https://undergraduateresearch.princeton.edu/news/2026/undergraduate-publishing-opportunity-tulane-journal-policy-political-economy",
+      "status": "error",
+      "http_status": 403,
+      "detail": "HTTP 403; manual browser check needed.",
+      "change": "unavailable"
+    },
+    {
+      "url": "https://warwick.ac.uk/fac/cross_fac/education-academy/students/reinvention/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://warwick.ac.uk/fac/cross_fac/education-academy/students/reinvention/",
+      "title": "Reinvention Journal",
+      "text_characters": 3301,
+      "fingerprint": "9dc6f5f5483d8323f21439022a5361b9d344ae359bf26538233653797a58e568",
+      "change": "baseline"
+    },
+    {
+      "url": "https://wfulr.org/submit-a-proposal/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://wfulr.org/submit-a-proposal/",
+      "title": "Submit a Proposal - Wake Forest Undergraduate Law Review",
+      "text_characters": 3912,
+      "fingerprint": "198da10fff555563510f25e5403a36775986c431d34718075ad0de5300d83cd2",
+      "change": "baseline"
+    },
+    {
+      "url": "https://wp.stolaf.edu/poli-sci/pi-sigma-alpha-undergraduate-journal-of-politics/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://wp.stolaf.edu/poli-sci/pi-sigma-alpha-undergraduate-journal-of-politics/",
+      "title": "Pi Sigma Alpha Undergraduate Journal of Politics – Political Science A house An old-school phone handset St. Olaf College Logo",
+      "text_characters": 3009,
+      "fingerprint": "b64eccf9b224ace2ea7c526af49adae4ed599bcbfa160cced1a1531f12df3cd1",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.culawreview.org/submissions",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.culawreview.org/submissions",
+      "title": "Submissions — Columbia Undergraduate Law Review",
+      "text_characters": 8565,
+      "fingerprint": "50f4b2164c58d081d222662428f481e0847ce7f38e4d3a574820e108cb49dc2f",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.ethicajournal.com/submissions",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.ethicajournal.com/submissions",
+      "title": "Submissions | Ethica Journal",
+      "text_characters": 13283,
+      "fingerprint": "13c52c4ec457ccf3c3347356b8a8812b1c07e0d99a9e161942e612ee9ec9b854",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.jurpress.org/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.jurpress.org/",
+      "title": "Journal of Undergraduate Research and Scholarly excellence",
+      "text_characters": 1049,
+      "fingerprint": "9f515e3258d9bbe7a9d6ab5b628c88df49e7837cdd5372e1f5a74d9021f0a0f0",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.jurpress.org/history",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.jurpress.org/history",
+      "title": "History — Journal of Undergraduate Research and Scholarly excellence",
+      "text_characters": 1404,
+      "fingerprint": "aa8884fc0e2f2f9816c8f693123c6eef1b707564dfa55eeb2041109ed7568487",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.jurpress.org/submissionguidelines",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.jurpress.org/submissionguidelines",
+      "title": "Guidelines — Journal of Undergraduate Research and Scholarly excellence",
+      "text_characters": 7967,
+      "fingerprint": "c49901e1d6312574b9c5cfa96262c8819e29a58899194000c8d4f9fffdc66213",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.monmouthcollege.edu/mjur/call-for-papers/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.monmouthcollege.edu/mjur/call-for-papers/",
+      "title": "Call For Papers • MJUR • Monmouth College",
+      "text_characters": 3718,
+      "fingerprint": "2ba2fe2b8d536730ef99f208aa03e7a9e5b57d96ab87634e3eedcb0379a4d2b5",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.pulj.org/",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pulj.org/",
+      "title": "Penn Undergraduate Law Journal - Home",
+      "text_characters": 681,
+      "fingerprint": "73fff630ee2408f8d86e9253823fce3aea2e21f7d64691ffb2e103c81de3c48a",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.pulj.org/faqs.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pulj.org/faqs.html",
+      "title": "FAQs - Penn Undergraduate Law Journal",
+      "text_characters": 6204,
+      "fingerprint": "25148d99388bbac58dab38ed9a1d9cc5385b6d356b2a638a787a6c788b86a7e5",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.pulj.org/submissions.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.pulj.org/submissions.html",
+      "title": "Submissions - Penn Undergraduate Law Journal",
+      "text_characters": 2550,
+      "fingerprint": "cc4adf1a784b501e59466a1aeffce782624ff993415a47578dd426eab62213d8",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.stonybrook.edu/history/making-history/undergraduate-journal.html",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.stonybrook.edu/history/making-history/undergraduate-journal.html",
+      "title": "The Stony Brook Undergraduate History Journal",
+      "text_characters": 1969,
+      "fingerprint": "0a983941c67fb7318cb3c9e2850deb4381555c84b4ef2dee73b7dacc120d3049",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.thetulanejournal.org/submit",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.thetulanejournal.org/submit",
+      "title": "SUBMIT | The Tulane Journal",
+      "text_characters": 2989,
+      "fingerprint": "734a1aa411ac49d369f710b4bf20c4a2444fa82c74384db51e39dc75f69620e1",
+      "change": "baseline"
+    },
+    {
+      "url": "https://www.vtulr.org/submit",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://www.vtulr.org/submit",
+      "title": "Submit an Article | Virginia Tech Undergraduate Law Review",
+      "text_characters": 955,
+      "fingerprint": "d8c114d9b0f6a38bbaa8af35100efdb579a926c1e5e8569704fde7b53d1e19cd",
+      "change": "baseline"
+    }
+  ],
+  "review_alerts": [
+    {
+      "id": "national-undergraduate-law-review",
+      "name": "National Undergraduate Law Review",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Deadline in 7 days: December 31, 2026, 11:59 p.m. Central Time"
+      ]
+    },
+    {
+      "id": "a-priori",
+      "name": "A Priori",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Deadline in 9 days: January 2, 2027"
+      ]
+    },
+    {
+      "id": "foundations",
+      "name": "Foundations",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Deadline in 17 days: January 10, 2027"
+      ]
+    },
+    {
+      "id": "righting-wrongs",
+      "name": "Righting Wrongs: A Journal of Human Rights",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Deadline in 17 days: January 10, 2027"
+      ]
+    },
+    {
+      "id": "wake-forest-undergraduate-law-review",
+      "name": "Wake Forest Undergraduate Law Review",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Deadline in 17 days: January 10, 2027, 11:59 p.m. — article proposals"
+      ]
+    },
+    {
+      "id": "midwest-journal-undergraduate-research",
+      "name": "Midwest Journal of Undergraduate Research",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Deadline in 22 days: January 15, 2027"
+      ]
+    },
+    {
+      "id": "amherst-college-law-review",
+      "name": "Amherst College Law Review",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Deadline in 29 days: January 22, 2027, end of day"
+      ]
+    },
+    {
+      "id": "meditations",
+      "name": "Meditations",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Deadline in 29 days: January 22, 2027"
+      ]
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus Undergraduate Philosophy Journal",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Source check unavailable: https://prometheus.students.jh.edu/?page_id=192 (HTTP 403; manual browser check needed.)",
+        "Source check unavailable: https://prometheus.students.jh.edu/?page_id=241 (HTTP 403; manual browser check needed.)"
+      ]
+    },
+    {
+      "id": "tulane-policy-political-economy",
+      "name": "Tulane Journal of Policy and Political Economy",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Source check unavailable: https://undergraduateresearch.princeton.edu/news/2026/undergraduate-publishing-opportunity-tulane-journal-policy-political-economy (HTTP 403; manual browser check needed.)"
+      ]
+    }
+  ],
+  "notice": "Automated fetches and fingerprints are not editorial verification. No eligibility or deadline facts were inferred."
+}

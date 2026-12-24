@@ -8,10 +8,6 @@ Individual editorial check dates range from 2026-12-23 to 2026-12-24.
 
 Source checks: 53. New baselines are not claimed as source changes.
 
-## Website mirror check
-
-- [ ] Website data could not be refreshed: national-undergraduate-law-review: invalid publication types.
-
 ## Items needing editorial review
 
 - [ ] **[National Undergraduate Law Review](https://uglaw.1jd.org/ugjournals/#national-undergraduate-law-review)** (editorially checked 2026-12-23)
@@ -25,6 +21,7 @@ Source checks: 53. New baselines are not claimed as source changes.
 - [ ] **[Capstone Journal of Law and Public Policy](https://uglaw.1jd.org/ugjournals/#capstone-journal-law-public-policy)** (editorially checked 2026-12-24)
   - Journal articles: deadline in 17 days: January 10, 2027 — Volume X journal articles
   - Source check unavailable: https://legalresearchclub.ua.edu/journal/submit/ (HTTP 403; manual browser check needed.)
+  - Source check unavailable: https://legalresearchclub.ua.edu/journal/ (HTTP 403; manual browser check needed.)
 - [ ] **[Foundations](https://uglaw.1jd.org/ugjournals/#foundations)** (editorially checked 2026-12-23)
   - Journal articles: deadline in 17 days: January 10, 2027
 - [ ] **[Righting Wrongs: A Journal of Human Rights](https://uglaw.1jd.org/ugjournals/#righting-wrongs)** (editorially checked 2026-12-23)

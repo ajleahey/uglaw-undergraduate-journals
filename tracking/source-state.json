@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:48:24+00:00",
+  "updated_at": "2026-12-24T18:52:03+00:00",
   "sources": {
     "https://ajuronline.org/": {
       "url": "https://ajuronline.org/",
@@ -11,7 +11,7 @@
       "fingerprint": "f94024ffbbdbf1c58d733d0ccb1ceb61d4cd45cdbb89c3baba62e5bed8e278ab",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://ajuronline.org/qa/": {
       "url": "https://ajuronline.org/qa/",
@@ -23,7 +23,7 @@
       "fingerprint": "32ae9eb819874ecb75d5cbfe1cfc3f92fe159f0ca7b9fcc35d435d206b002598",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://ajuronline.org/submissions/": {
       "url": "https://ajuronline.org/submissions/",
@@ -35,7 +35,7 @@
       "fingerprint": "a755b955c8a616335f678107d125025f00aadd427393853ebd5c682f1626b20a",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://amherstlawreview.wordpress.com/format-guidelines/": {
       "url": "https://amherstlawreview.wordpress.com/format-guidelines/",
@@ -47,7 +47,7 @@
       "fingerprint": "5c7a2d75a8516ebcd0bd5c7a16c27ef456c1716779f000dd726ce76d9449b9e4",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://blogs.webster.edu/humanrights/call-for-papers/": {
       "url": "https://blogs.webster.edu/humanrights/call-for-papers/",
@@ -59,7 +59,7 @@
       "fingerprint": "9020e55affb8da595a58b4d0adffd10c7e153153b6f4209ca8762a26a25713a8",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://brownapriori.org/submission": {
       "url": "https://brownapriori.org/submission",
@@ -71,7 +71,7 @@
       "fingerprint": "58e016c34c286457510415706a01a8705ce3bd1dd25042e8ce2408227234cb8e",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://econ.georgetown.edu/ug_opportunities/amherst-college-law-review-call-for-submissions/": {
       "url": "https://econ.georgetown.edu/ug_opportunities/amherst-college-law-review-call-for-submissions/",
@@ -83,7 +83,7 @@
       "fingerprint": "a67e959de0f25c0c11f79c642fd57802a47eaa313abe24c55693a6f5bbf98aed",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://guulr.com/": {
       "url": "https://guulr.com/",
@@ -93,9 +93,9 @@
       "title": "Georgetown University Undergraduate Law Review",
       "text_characters": 3767,
       "fingerprint": "a9d3ed4006301992c52d6e4ec312f1e66f819c1d718c59e327d2bda7174a6a53",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://guulr.com/submission-requirements/": {
       "url": "https://guulr.com/submission-requirements/",
@@ -105,9 +105,9 @@
       "title": "Submit – Georgetown University Undergraduate Law Review",
       "text_characters": 3858,
       "fingerprint": "ff85e1aa4a9f3113f30bd96b5eb259bcda4e510cf574363047cb26f770604b82",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://johnjayulr.org/submissions/": {
       "url": "https://johnjayulr.org/submissions/",
@@ -119,7 +119,7 @@
       "fingerprint": "d5c6b2454616d0d99bb5773751e1b587d4632d10011490c289cbd57b147612ce",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://jurh.net/": {
       "url": "https://jurh.net/",
@@ -131,7 +131,7 @@
       "fingerprint": "82a8fcf0428effbc0989469669fdc91834005e3b3adce4b72ffcb73683a97c8d",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://jurh.net/submission-information-guidelines/": {
       "url": "https://jurh.net/submission-information-guidelines/",
@@ -143,7 +143,7 @@
       "fingerprint": "b3e00bc0c3e3f5e414928670b1ba1be978ffbccc4daf51e742fc21d2ed14f290",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://law.stanford.edu/stanford-law-policy-review-slpr/2026-2027-undergraduate-essay-contest/": {
       "url": "https://law.stanford.edu/stanford-law-policy-review-slpr/2026-2027-undergraduate-essay-contest/",
@@ -153,9 +153,9 @@
       "title": "2026-2027 Undergraduate Essay Contest - Stanford Law & Policy Review - Stanford Law School logo-footer logo-full logo-stanford-university logo menu-close menu C",
       "text_characters": 2395,
       "fingerprint": "c2d87b7d87d7cb95df0a8bdf2a5b59224dd162452f249c58ce5acca966d54ec7",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://legalresearchclub.ua.edu/journal/": {
       "url": "https://legalresearchclub.ua.edu/journal/",
@@ -167,7 +167,9 @@
       "fingerprint": "bb3a1e1c7f2b23e70f18837d96613149fae618ffddc507e4ab46977b8818c5d8",
       "change": "baseline",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:48:24+00:00",
+      "last_error_at": "2026-12-24T18:52:03+00:00",
+      "last_error": "HTTP 403; manual browser check needed."
     },
     "https://michiganjournalhistory.wordpress.com/submissions/": {
       "url": "https://michiganjournalhistory.wordpress.com/submissions/",
@@ -177,9 +179,9 @@
       "title": "Submissions – Michigan Journal of History",
       "text_characters": 1583,
       "fingerprint": "1d9e439e1bc7c3a2815a5d714f2e5179d7de0ba2a0b7f178e0a0d1f832ea90c9",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://penn.manifoldapp.org/journals/foundations": {
       "url": "https://penn.manifoldapp.org/journals/foundations",
@@ -191,7 +193,7 @@
       "fingerprint": "1893f0810f1ced97518fa3f5b3d4163cbec8a7dc4006115ed6a6bfd7b84304fa",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://pennbioethicsjournal.com/submit/": {
       "url": "https://pennbioethicsjournal.com/submit/",
@@ -201,9 +203,9 @@
       "title": "Submit – Penn Bioethics Journal",
       "text_characters": 1225,
       "fingerprint": "540ae58f71ea77b3147f1311cc5357cef75a87e02fa85ea9acc2741079b61d80",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://philosophy.ucla.edu/undergraduate/meditations-journal/": {
       "url": "https://philosophy.ucla.edu/undergraduate/meditations-journal/",
@@ -215,7 +217,7 @@
       "fingerprint": "bc94de41b2dba5a11fbb3caeb7edb8056d5bec3988b4121f1e383e46870a7227",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://pisigmaalpha.org/psa-journal-home/": {
       "url": "https://pisigmaalpha.org/psa-journal-home/",
@@ -227,7 +229,7 @@
       "fingerprint": "78686e7ea385dd768af194b9dece05ad1b8d9c30dbc7c236c17a96e7ece8ce27",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://prelaw.brown.edu/opportunities": {
       "url": "https://prelaw.brown.edu/opportunities",
@@ -239,7 +241,7 @@
       "fingerprint": "5520654c9c52d1b04033302384e528c10ec9e4fc6c2d0e5ea53b7e70828d67a5",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://reinventionjournal.org/index.php/reinvention/about/submissions": {
       "url": "https://reinventionjournal.org/index.php/reinvention/about/submissions",
@@ -251,7 +253,7 @@
       "fingerprint": "f8b369577fb0a657e07d0243bc0a170d99295d05ba78b7fea33577fd589cfb57",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://sites.google.com/adelphi.edu/aulr/submissions": {
       "url": "https://sites.google.com/adelphi.edu/aulr/submissions",
@@ -261,9 +263,9 @@
       "title": "Adelphi Undergraduate Law Review - Submissions",
       "text_characters": 6130,
       "fingerprint": "bfd5c516f28ca9477f8a97aaed38cc8815d7f68623c072634b7088055e72ee07",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://sites.rutgers.edu/proteusjournal/submission-guidelines/": {
       "url": "https://sites.rutgers.edu/proteusjournal/submission-guidelines/",
@@ -275,7 +277,7 @@
       "fingerprint": "e6fc91b41db218f80a2d4b0d2b5035ae41d0774c93e68133893dae1374f0c4d7",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://ulrfsu.org/external-submissions/": {
       "url": "https://ulrfsu.org/external-submissions/",
@@ -287,7 +289,7 @@
       "fingerprint": "6bf0f1b63c422f4cefc11238d084440739d637108297bade0176bece9ed45ea1",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://undergraduatelawreview.org/submit": {
       "url": "https://undergraduatelawreview.org/submit",
@@ -299,7 +301,7 @@
       "fingerprint": "816da44752120548e181bbb5edb52cc92c1139c5afd5962ad777f8c0ef9e1bef",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://uscjournal.wixsite.com/uscjls/general-clean": {
       "url": "https://uscjournal.wixsite.com/uscjls/general-clean",
@@ -309,9 +311,9 @@
       "title": "Join & Submissions | uscjls",
       "text_characters": 1842,
       "fingerprint": "5d2c2ec33ecde034728cd74a4f45e5f3de51def612a7718f17d4fddaa285e7f0",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://warwick.ac.uk/fac/cross_fac/education-academy/students/reinvention/": {
       "url": "https://warwick.ac.uk/fac/cross_fac/education-academy/students/reinvention/",
@@ -323,7 +325,7 @@
       "fingerprint": "9dc6f5f5483d8323f21439022a5361b9d344ae359bf26538233653797a58e568",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://waves.clas.ufl.edu/submissions/": {
       "url": "https://waves.clas.ufl.edu/submissions/",
@@ -333,9 +335,9 @@
       "title": "Submissions - Waves: An Undergraduate Journal",
       "text_characters": 6458,
       "fingerprint": "f64ec6d3983b70b45ea522396ba5cc9cc11cb0bfc744f6c423cf7908f64a822f",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://wfulr.org/submit-a-proposal/": {
       "url": "https://wfulr.org/submit-a-proposal/",
@@ -347,7 +349,7 @@
       "fingerprint": "198da10fff555563510f25e5403a36775986c431d34718075ad0de5300d83cd2",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://wp.stolaf.edu/poli-sci/pi-sigma-alpha-undergraduate-journal-of-politics/": {
       "url": "https://wp.stolaf.edu/poli-sci/pi-sigma-alpha-undergraduate-journal-of-politics/",
@@ -359,7 +361,7 @@
       "fingerprint": "b64eccf9b224ace2ea7c526af49adae4ed599bcbfa160cced1a1531f12df3cd1",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.apollonejournal.org/submit-your-work": {
       "url": "https://www.apollonejournal.org/submit-your-work",
@@ -369,9 +371,9 @@
       "title": "Submit Your Work — Apollon Undergraduate Journal",
       "text_characters": 7125,
       "fingerprint": "bfe972a108ef0cbb2ef0c9b7a9499a0c157749bb8be753621623660601022e66",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.culawreview.org/submissions": {
       "url": "https://www.culawreview.org/submissions",
@@ -383,7 +385,7 @@
       "fingerprint": "50f4b2164c58d081d222662428f481e0847ce7f38e4d3a574820e108cb49dc2f",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.dukeundergraduatelawreview.com/new-page-4": {
       "url": "https://www.dukeundergraduatelawreview.com/new-page-4",
@@ -393,9 +395,9 @@
       "title": "Submissions — Duke Undergraduate Law Review",
       "text_characters": 1593,
       "fingerprint": "066cc60a0a5eb3e9fb1c78d95c57737d85d3e3be234ef8a8da40d301a4814f48",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.ethicajournal.com/submissions": {
       "url": "https://www.ethicajournal.com/submissions",
@@ -407,7 +409,7 @@
       "fingerprint": "13c52c4ec457ccf3c3347356b8a8812b1c07e0d99a9e161942e612ee9ec9b854",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.jurpress.org/": {
       "url": "https://www.jurpress.org/",
@@ -419,7 +421,7 @@
       "fingerprint": "9f515e3258d9bbe7a9d6ab5b628c88df49e7837cdd5372e1f5a74d9021f0a0f0",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.jurpress.org/history": {
       "url": "https://www.jurpress.org/history",
@@ -431,7 +433,7 @@
       "fingerprint": "aa8884fc0e2f2f9816c8f693123c6eef1b707564dfa55eeb2041109ed7568487",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.jurpress.org/submissionguidelines": {
       "url": "https://www.jurpress.org/submissionguidelines",
@@ -443,7 +445,7 @@
       "fingerprint": "c49901e1d6312574b9c5cfa96262c8819e29a58899194000c8d4f9fffdc66213",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.monmouthcollege.edu/mjur/call-for-papers/": {
       "url": "https://www.monmouthcollege.edu/mjur/call-for-papers/",
@@ -455,7 +457,7 @@
       "fingerprint": "2ba2fe2b8d536730ef99f208aa03e7a9e5b57d96ab87634e3eedcb0379a4d2b5",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.ocf.berkeley.edu/~clios/submissions/": {
       "url": "https://www.ocf.berkeley.edu/~clios/submissions/",
@@ -465,9 +467,9 @@
       "title": "Submissions – Clio's Scroll",
       "text_characters": 4024,
       "fingerprint": "190f8cba329e7966ff4b3967a0f7a1ef2b094ec4292d994830c19f04579cf29b",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.pulj.org/": {
       "url": "https://www.pulj.org/",
@@ -479,7 +481,7 @@
       "fingerprint": "73fff630ee2408f8d86e9253823fce3aea2e21f7d64691ffb2e103c81de3c48a",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.pulj.org/faqs.html": {
       "url": "https://www.pulj.org/faqs.html",
@@ -491,7 +493,7 @@
       "fingerprint": "25148d99388bbac58dab38ed9a1d9cc5385b6d356b2a638a787a6c788b86a7e5",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.pulj.org/submissions.html": {
       "url": "https://www.pulj.org/submissions.html",
@@ -503,7 +505,7 @@
       "fingerprint": "cc4adf1a784b501e59466a1aeffce782624ff993415a47578dd426eab62213d8",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.stonybrook.edu/history/making-history/undergraduate-journal.html": {
       "url": "https://www.stonybrook.edu/history/making-history/undergraduate-journal.html",
@@ -515,7 +517,7 @@
       "fingerprint": "0a983941c67fb7318cb3c9e2850deb4381555c84b4ef2dee73b7dacc120d3049",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.thetulanejournal.org/submit": {
       "url": "https://www.thetulanejournal.org/submit",
@@ -527,7 +529,7 @@
       "fingerprint": "734a1aa411ac49d369f710b4bf20c4a2444fa82c74384db51e39dc75f69620e1",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.vanderbilthistoricalreview.com/submit-now": {
       "url": "https://www.vanderbilthistoricalreview.com/submit-now",
@@ -537,9 +539,9 @@
       "title": "SUBMIT | Vandy Hist. Review",
       "text_characters": 4976,
       "fingerprint": "382be99766d29e45310c122538feadb7f6e51e2d630b08f596c20de62beef1a3",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.vtulr.org/submit": {
       "url": "https://www.vtulr.org/submit",
@@ -551,7 +553,7 @@
       "fingerprint": "d8c114d9b0f6a38bbaa8af35100efdb579a926c1e5e8569704fde7b53d1e19cd",
       "change": "unchanged",
       "first_seen_at": "2026-12-24T16:40:40+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://www.yaleundergraduatelawjournal.com/submit-your-writing": {
       "url": "https://www.yaleundergraduatelawjournal.com/submit-your-writing",
@@ -561,9 +563,9 @@
       "title": "Submit Your Writing — Yale Undergraduate Law Journal",
       "text_characters": 599,
       "fingerprint": "978ff8d12daf423303ee6eb25e413fe8e9729cf796d0ded1f39f1bdc5b6169a5",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://yalehistoricalreview.ghost.io/howtogetinvolved/": {
       "url": "https://yalehistoricalreview.ghost.io/howtogetinvolved/",
@@ -573,9 +575,9 @@
       "title": "How to Submit/Get Involved",
       "text_characters": 1711,
       "fingerprint": "a206ef33f1488c6ba5d9da88b3d749247adfa389e101dfbbdf04bf9768c538f4",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     },
     "https://yris.yira.org/submission-guidelines/": {
       "url": "https://yris.yira.org/submission-guidelines/",
@@ -585,9 +587,9 @@
       "title": "Submission Guidelines - The Yale Review Of International Studies",
       "text_characters": 3545,
       "fingerprint": "e0bba2e8d3387c0ab4a9f2d6525a515b0d89d03f1459bfcd29efbcde74ac6fe4",
-      "change": "baseline",
+      "change": "unchanged",
       "first_seen_at": "2026-12-24T18:48:24+00:00",
-      "last_success_at": "2026-12-24T18:48:24+00:00"
+      "last_success_at": "2026-12-24T18:52:03+00:00"
     }
   }
 }

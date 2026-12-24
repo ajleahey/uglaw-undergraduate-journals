@@ -1,10 +1,11 @@
 {
-  "run_at": "2026-12-24T18:48:24+00:00",
+  "run_at": "2026-12-24T18:52:03+00:00",
   "published_data_url": "https://uglaw.1jd.org/ugjournals/journals.json",
   "website_sync": {
     "requested": true,
-    "status": "error",
-    "detail": "national-undergraduate-law-review: invalid publication types."
+    "status": "ok",
+    "http_status": 200,
+    "directory_changed": false
   },
   "editorial_snapshot_checked_at": "2026-12-24",
   "editorial_check_dates": {
@@ -92,7 +93,7 @@
       "title": "Georgetown University Undergraduate Law Review",
       "text_characters": 3767,
       "fingerprint": "a9d3ed4006301992c52d6e4ec312f1e66f819c1d718c59e327d2bda7174a6a53",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://guulr.com/submission-requirements/",
@@ -102,7 +103,7 @@
       "title": "Submit – Georgetown University Undergraduate Law Review",
       "text_characters": 3858,
       "fingerprint": "ff85e1aa4a9f3113f30bd96b5eb259bcda4e510cf574363047cb26f770604b82",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://johnjayulr.org/submissions/",
@@ -142,17 +143,14 @@
       "title": "2026-2027 Undergraduate Essay Contest - Stanford Law & Policy Review - Stanford Law School logo-footer logo-full logo-stanford-university logo menu-close menu C",
       "text_characters": 2395,
       "fingerprint": "c2d87b7d87d7cb95df0a8bdf2a5b59224dd162452f249c58ce5acca966d54ec7",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://legalresearchclub.ua.edu/journal/",
-      "status": "ok",
-      "http_status": 200,
-      "final_url": "https://legalresearchclub.ua.edu/journal/",
-      "title": "The Capstone Journal of Law and Public Policy – Legal Research Club",
-      "text_characters": 1468,
-      "fingerprint": "bb3a1e1c7f2b23e70f18837d96613149fae618ffddc507e4ab46977b8818c5d8",
-      "change": "baseline"
+      "status": "error",
+      "http_status": 403,
+      "detail": "HTTP 403; manual browser check needed.",
+      "change": "unavailable"
     },
     {
       "url": "https://legalresearchclub.ua.edu/journal/submit/",
@@ -169,7 +167,7 @@
       "title": "Submissions – Michigan Journal of History",
       "text_characters": 1583,
       "fingerprint": "1d9e439e1bc7c3a2815a5d714f2e5179d7de0ba2a0b7f178e0a0d1f832ea90c9",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://penn.manifoldapp.org/journals/foundations",
@@ -189,7 +187,7 @@
       "title": "Submit – Penn Bioethics Journal",
       "text_characters": 1225,
       "fingerprint": "540ae58f71ea77b3147f1311cc5357cef75a87e02fa85ea9acc2741079b61d80",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://philosophy.ucla.edu/undergraduate/meditations-journal/",
@@ -253,7 +251,7 @@
       "title": "Adelphi Undergraduate Law Review - Submissions",
       "text_characters": 6130,
       "fingerprint": "bfd5c516f28ca9477f8a97aaed38cc8815d7f68623c072634b7088055e72ee07",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://sites.rutgers.edu/proteusjournal/submission-guidelines/",
@@ -300,7 +298,7 @@
       "title": "Join & Submissions | uscjls",
       "text_characters": 1842,
       "fingerprint": "5d2c2ec33ecde034728cd74a4f45e5f3de51def612a7718f17d4fddaa285e7f0",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://warwick.ac.uk/fac/cross_fac/education-academy/students/reinvention/",
@@ -320,7 +318,7 @@
       "title": "Submissions - Waves: An Undergraduate Journal",
       "text_characters": 6458,
       "fingerprint": "f64ec6d3983b70b45ea522396ba5cc9cc11cb0bfc744f6c423cf7908f64a822f",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://wfulr.org/submit-a-proposal/",
@@ -350,7 +348,7 @@
       "title": "Submit Your Work — Apollon Undergraduate Journal",
       "text_characters": 7125,
       "fingerprint": "bfe972a108ef0cbb2ef0c9b7a9499a0c157749bb8be753621623660601022e66",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://www.culawreview.org/submissions",
@@ -370,7 +368,7 @@
       "title": "Submissions — Duke Undergraduate Law Review",
       "text_characters": 1593,
       "fingerprint": "066cc60a0a5eb3e9fb1c78d95c57737d85d3e3be234ef8a8da40d301a4814f48",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://www.ethicajournal.com/submissions",
@@ -430,7 +428,7 @@
       "title": "Submissions – Clio's Scroll",
       "text_characters": 4024,
       "fingerprint": "190f8cba329e7966ff4b3967a0f7a1ef2b094ec4292d994830c19f04579cf29b",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://www.pulj.org/",
@@ -490,7 +488,7 @@
       "title": "SUBMIT | Vandy Hist. Review",
       "text_characters": 4976,
       "fingerprint": "382be99766d29e45310c122538feadb7f6e51e2d630b08f596c20de62beef1a3",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://www.vtulr.org/submit",
@@ -510,7 +508,7 @@
       "title": "Submit Your Writing — Yale Undergraduate Law Journal",
       "text_characters": 599,
       "fingerprint": "978ff8d12daf423303ee6eb25e413fe8e9729cf796d0ded1f39f1bdc5b6169a5",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://yalehistoricalreview.ghost.io/howtogetinvolved/",
@@ -520,7 +518,7 @@
       "title": "How to Submit/Get Involved",
       "text_characters": 1711,
       "fingerprint": "a206ef33f1488c6ba5d9da88b3d749247adfa389e101dfbbdf04bf9768c538f4",
-      "change": "baseline"
+      "change": "unchanged"
     },
     {
       "url": "https://yris.yira.org/submission-guidelines/",
@@ -530,7 +528,7 @@
       "title": "Submission Guidelines - The Yale Review Of International Studies",
       "text_characters": 3545,
       "fingerprint": "e0bba2e8d3387c0ab4a9f2d6525a515b0d89d03f1459bfcd29efbcde74ac6fe4",
-      "change": "baseline"
+      "change": "unchanged"
     }
   ],
   "review_alerts": [
@@ -572,7 +570,8 @@
       "editorially_checked": "2026-12-24",
       "reasons": [
         "Journal articles: deadline in 17 days: January 10, 2027 — Volume X journal articles",
-        "Source check unavailable: https://legalresearchclub.ua.edu/journal/submit/ (HTTP 403; manual browser check needed.)"
+        "Source check unavailable: https://legalresearchclub.ua.edu/journal/submit/ (HTTP 403; manual browser check needed.)",
+        "Source check unavailable: https://legalresearchclub.ua.edu/journal/ (HTTP 403; manual browser check needed.)"
       ]
     },
     {

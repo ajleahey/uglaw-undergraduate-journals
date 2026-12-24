@@ -14,8 +14,8 @@ def build(snapshot=False):
         deadline = j['deadline']['text']
         if j['deadline']['type'] == 'fixed' and date.fromisoformat(j['deadline']['date']) < date.today():
             deadline = 'Past call: ' + deadline
-        rows.append('| [' + md(j['name']) + '](' + SITE + '#' + j['id'] + ') | ' + md(', '.join(j['subjects'])) + ' | ' + md(deadline) + ' | ' + ('Yes; see conditions' if j['graduates_allowed'] else 'Not confirmed') + ' |')
-    readme = f'''# UGLaw Undergraduate Journals
+        rows.append('| [' + md(j['name']) + '](' + SITE + '#' + j['id'] + ') | ' + md(', '.join(j['publication_types'])) + ' | ' + md(deadline) + ' | ' + ('Yes; see conditions' if j['graduates_allowed'] else 'Not confirmed') + ' |')
+    readme = f'''# UGLaw Undergraduate Publishing
 
 ## [Browse the searchable journal finder →]({SITE})
 
@@ -25,19 +25,20 @@ This repository mirrors the undergraduate-journal resource for Drexel UGLaw seni
 It preserves the list and its research history so students and faculty can share it,
 suggest corrections, and see what changed over time.
 
-- **{len(journals)} journals** in law, public policy, ethics, humanities, and related research.
-- Official sources last researched **{data['checked_at']}**. Each record carries its own verification date.
+- **{len(journals)} publications** in law, public policy, ethics, humanities, and related research.
+- Directory updated **{data['checked_at']}**. Each record carries its own source-verification date.
+- Publication-type filters distinguish academic journals, law reviews, essay competitions with publication, and short-form legal commentary. Minimum-grade restrictions appear in the full notes, data, and website.
 - [Full journal notes](JOURNALS.md) · [All records as CSV](data/journals.csv) · [Structured JSON](data/journals.json)
 - [Dated directory snapshots](snapshots/) · [Automated check history](tracking/reports/) · [Review alerts](https://github.com/{REPOSITORY}/issues?q=is%3Aissue+label%3Ajournal-review)
 - [Suggest a correction](https://github.com/{REPOSITORY}/issues/new/choose)
 
-## Journal list
+## Publication list
 
 Names below link directly to each journal's entry in the searchable website. A past
 deadline is a lead for a future issue, not an open call. Post-graduation eligibility
 is conditional; read the complete record and current official guidelines.
 
-| Journal | Subject | Published deadline / window | Work submitted after graduation? |
+| Publication | Publication type(s) | Main-route deadline / window | Work submitted after graduation? |
 | --- | --- | --- | --- |
 ''' + '\n'.join(rows) + f'''
 
@@ -68,19 +69,24 @@ python3 scripts/build_directory.py --snapshot
 python3 scripts/check_sources.py
 ```
 
+CSV exports contain one row per submission route, so a publication can appear more
+than once with different deadlines and manuscript requirements.
+
 The first command tests monitoring and validation. The second rebuilds this README,
 the full notes, CSV, and a dated snapshot. The third checks public submission pages;
 add `--sync` to refresh the mirrored data from the website first. Publishing review
 issues is a separate step used by the GitHub workflow.
 '''
     (ROOT / 'README.md').write_text(readme)
-    full = ['# Journal details', '', f'[Search and filter the live directory]({SITE})', '',
+    full = ['# Publication details', '', f'[Search and filter the live directory]({SITE})', '',
             'These are editorial summaries of the linked official rules. Verify the current call before submitting.', '']
     for j in journals:
         full.extend(['## ' + j['name'], '', j['institution'], '', j['fit'], '',
                      '**Deadline / window:** ' + j['deadline']['text'], '', j['deadline']['notes'], '',
                      '**Eligibility:** ' + j['eligibility'], '', '**After graduation:** ' + j['after_graduation'], '',
-                     '**Manuscript:** ' + j['length'], '', '**Review:** ' + j['review'], ''])
+                     '**Publication types:** ' + ', '.join(j['publication_types']), '', '**Minimum grade required:** ' + j['minimum_grade']['text'], '', '**Review:** ' + j['review'], ''])
+        for route in j['routes']:
+            full.extend(['### ' + route['name'], '', '**Type:** ' + route['type'], '', '**Deadline:** ' + route['deadline']['text'], '', route['deadline']['notes'], '', '**Manuscript:** ' + route['length'], '', route['note'], '', '[Route guidelines](' + route['url'] + ')', ''])
         full.extend('- ' + note for note in j['notes'])
         full.extend(['', '**Official sources:**'])
         full.extend('- [' + md(source['label']) + '](' + source['url'] + ')' for source in j['sources'])
@@ -91,9 +97,10 @@ issues is a separate step used by the GitHub workflow.
         return "'" + value if value.startswith(('=', '+', '-', '@')) else value
     with (ROOT / 'data/journals.csv').open('w', newline='', encoding='utf-8-sig') as f:
         writer = csv.writer(f)
-        writer.writerow(['Journal', 'Institution', 'Subjects', 'Deadline / window', 'Deadline notes', 'Eligibility', 'After graduation', 'Manuscript', 'Review', 'Notes', 'Official sources', 'Editorially checked', 'Searchable entry'])
+        writer.writerow(['Publication', 'Publication type', 'Submission route', 'Institution', 'Subjects', 'Deadline / window', 'Deadline notes', 'Eligibility', 'After graduation', 'Minimum grade required', 'Manuscript', 'Route notes', 'Important notes', 'Official sources', 'Editorially checked', 'Searchable entry'])
         for j in journals:
-            writer.writerow(map(cell, [j['name'], j['institution'], '; '.join(j['subjects']), j['deadline']['text'], j['deadline']['notes'], j['eligibility'], j['after_graduation'], j['length'], j['review'], ' '.join(j['notes']), ' | '.join(s['url'] for s in j['sources']), j['checked_at'], SITE + '#' + j['id']]))
+            for route in j['routes']:
+                writer.writerow(map(cell, [j['name'], route['type'], route['name'], j['institution'], '; '.join(j['subjects']), route['deadline']['text'], route['deadline']['notes'], j['eligibility'], j['after_graduation'], j['minimum_grade']['text'], route['length'], route['note'], ' '.join(j['notes']), ' | '.join(s['url'] for s in j['sources']), j['checked_at'], SITE + '#' + j['id']]))
     if snapshot:
         canonical = json.dumps(data, ensure_ascii=False, sort_keys=True)
         ident = fingerprint(canonical)[:12]

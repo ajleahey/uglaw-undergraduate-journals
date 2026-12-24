@@ -25,6 +25,15 @@ a year to an undated annual window. Classify a journal as rolling only when its
 official rules say so. An after-graduation flag means a published route exists,
 not that every graduate qualifies. Never replace source conflicts with guesses.
 
+Publication types distinguish academic journals, law reviews, essay competitions
+with publication, and short-form legal commentary. Each `routes` entry has its own
+type and deadline. Preserve separate routes when an article call and a blog or
+commentary window differ. CSV exports contain one row per route.
+
+Record minimum grades exactly, including conditional rules for graded coursework.
+`not_stated` and `not_recorded` are uncertainty labels, not evidence that no restriction
+exists. Do not advance older records' editorial dates when adding other publications.
+
 ## Monitoring details
 
 - Monday schedule: 13:23 UTC. GitHub scheduled jobs can be delayed; Actions shows

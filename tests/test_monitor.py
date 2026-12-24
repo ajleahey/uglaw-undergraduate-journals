@@ -63,7 +63,7 @@ class MonitorTests(unittest.TestCase):
             self.assertEqual('blocked', check_sources.fetch_source('https://example.edu')['status'])
 
     def test_deadline_warnings_are_not_new_facts(self):
-        record = copy.deepcopy(self.data['journals'][0]); record['deadline'] = {'type':'fixed','date':'2026-12-31','text':'December 31, 2026'}; record['checked_at']='2026-12-23'
+        record = copy.deepcopy(self.data['journals'][0]); record['deadline'] = {'type':'fixed','date':'2026-12-31','text':'December 31, 2026'}; record['checked_at']='2026-12-23'; record.pop('routes', None)
         original = copy.deepcopy(record)
         reasons = check_sources.timing_reasons(record, date(2026, 12, 24))
         self.assertTrue(any('7 days' in r for r in reasons))
@@ -71,7 +71,7 @@ class MonitorTests(unittest.TestCase):
         self.assertTrue(any('expired' in r for r in check_sources.timing_reasons(record, date(2027, 1, 1))))
 
     def test_recurring_cutoff_does_not_become_a_dated_deadline(self):
-        record = copy.deepcopy(self.data['journals'][0]); record['deadline'] = {'type':'rolling','date':None,'text':'Rolling; March 5 spring cutoff'}; record['checked_at']='2026-12-23'
+        record = copy.deepcopy(self.data['journals'][0]); record['deadline'] = {'type':'rolling','date':None,'text':'Rolling; March 5 spring cutoff'}; record['checked_at']='2026-12-23'; record.pop('routes', None)
         self.assertEqual([], check_sources.timing_reasons(record, date(2026, 12, 24)))
         self.assertIsNone(record['deadline']['date'])
 
@@ -89,6 +89,30 @@ class MonitorTests(unittest.TestCase):
             self.assertEqual('known-good', state['sources'][url]['fingerprint'])
             self.assertEqual(data['checked_at'], report['editorial_snapshot_checked_at'])
             self.assertEqual('unavailable', report['observations'][0]['change'])
+
+    def test_route_deadlines_do_not_share_the_main_call_cutoff(self):
+        record = copy.deepcopy(self.data['journals'][0])
+        record['checked_at'] = '2026-12-23'
+        record['routes'] = [
+            {'name': 'Journal', 'deadline': {'type':'fixed', 'date':'2027-01-10', 'text':'January 10, 2027'}},
+            {'name': 'Commentary', 'deadline': {'type':'rolling', 'date':None, 'text':'Rolling'}}]
+        reasons = check_sources.timing_reasons(record, date(2026, 12, 24))
+        self.assertEqual(1, len(reasons))
+        self.assertIn('Journal:', reasons[0])
+        self.assertNotIn('Commentary', reasons[0])
+
+    def test_unknown_grade_is_not_a_claim_of_no_restriction(self):
+        record = copy.deepcopy(self.data['journals'][0])
+        record['minimum_grade'] = {'status':'not_recorded', 'grade':None, 'text':'Check the current rules.'}
+        data = copy.deepcopy(self.data)
+        data['journals'] = [record]
+        self.assertIsNone(common.validate(data)['journals'][0]['minimum_grade']['grade'])
+
+    def test_stated_grade_cannot_omit_its_threshold(self):
+        data = copy.deepcopy(self.data)
+        data['journals'][0]['minimum_grade'] = {'status':'required', 'grade':None, 'text':'A grade is required.'}
+        with self.assertRaises(ValueError):
+            common.validate(data)
 
     def test_closed_review_issue_is_not_reopened(self):
         report = {'run_at': '2026-12-24T12:00:00+00:00', 'review_alerts': [{}], 'website_sync': {'status': 'ok'}}

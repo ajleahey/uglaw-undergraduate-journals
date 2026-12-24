@@ -85,13 +85,15 @@ def compare_observation(observation, previous):
 
 def timing_reasons(journal, today):
     reasons = []
-    deadline = journal['deadline']
-    if deadline['type'] == 'fixed':
-        days = (date.fromisoformat(deadline['date']) - today).days
-        if days < 0:
-            reasons.append('Previously dated call has expired: ' + deadline['text'])
-        elif days <= 30:
-            reasons.append('Deadline in ' + str(days) + ' days: ' + deadline['text'])
+    routes = journal.get('routes') or [{'name': 'Main submission', 'deadline': journal['deadline']}]
+    for route in routes:
+        deadline = route['deadline']
+        if deadline['type'] == 'fixed':
+            days = (date.fromisoformat(deadline['date']) - today).days
+            if days < 0:
+                reasons.append(route['name'] + ': previously dated call has expired: ' + deadline['text'])
+            elif days <= 30:
+                reasons.append(route['name'] + ': deadline in ' + str(days) + ' days: ' + deadline['text'])
     age = (today - date.fromisoformat(journal['checked_at'])).days
     if age >= 60:
         reasons.append('Editorial verification is ' + str(age) + ' days old.')
@@ -144,13 +146,13 @@ def check(sync=False, timeout=20):
         if reasons:
             alerts.append({'id': journal['id'], 'name': journal['name'], 'editorially_checked': journal['checked_at'], 'reasons': reasons})
     report = {'run_at': checked, 'published_data_url': PUBLISHED_DATA, 'website_sync': sync_result,
-              'editorial_snapshot_checked_at': data['checked_at'], 'journals': len(data['journals']),
+              'editorial_snapshot_checked_at': data['checked_at'], 'editorial_check_dates': {'earliest': min(j['checked_at'] for j in data['journals']), 'latest': max(j['checked_at'] for j in data['journals'])}, 'journals': len(data['journals']),
               'sources_checked': len(urls), 'observations': observations, 'review_alerts': alerts,
               'notice': 'Automated fetches and fingerprints are not editorial verification. No eligibility or deadline facts were inferred.'}
     write_json(ROOT / 'tracking/latest.json', report)
     write_json(ROOT / 'tracking/reports' / (today.isoformat() + '.json'), report)
     lines = ['# Journal review - ' + today.isoformat(), '', '[Browse the searchable directory](' + SITE + ')', '',
-             report['notice'], '', 'Published facts were last researched ' + data['checked_at'] + '.', '',
+             report['notice'], '', 'Individual editorial check dates range from ' + report['editorial_check_dates']['earliest'] + ' to ' + report['editorial_check_dates']['latest'] + '.', '',
              'Source checks: ' + str(len(urls)) + '. New baselines are not claimed as source changes.', '']
     if sync_result['status'] == 'error':
         lines.extend(['## Website mirror check', '', '- [ ] Website data could not be refreshed: ' + sync_result['detail'], ''])

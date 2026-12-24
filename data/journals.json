@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23",
+  "checked_at": "2026-12-24",
   "journals": [
     {
       "id": "national-undergraduate-law-review",
@@ -34,7 +34,92 @@
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
       "external_confirmed": true,
-      "timeline_note": "Legal notes · 11:59 p.m. Central Time"
+      "timeline_note": "Legal notes · 11:59 p.m. Central Time",
+      "publication_types": [
+        "Law review"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "fixed",
+            "date": "2026-12-31",
+            "text": "December 31, 2026, 11:59 p.m. Central Time",
+            "notes": "Open call for the inaugural edition, scheduled for summer 2027."
+          },
+          "length": "1,500–3,000 words, excluding footnotes; PDF upload, at most 10 MB.",
+          "note": "",
+          "url": "https://undergraduatelawreview.org/submit",
+          "graduates_allowed": false
+        }
+      ]
+    },
+    {
+      "id": "waves",
+      "name": "Waves: An Undergraduate Journal",
+      "institution": "University of Florida",
+      "subjects": [
+        "Humanities",
+        "Interdisciplinary",
+        "Policy & politics"
+      ],
+      "fit": "A humanistic or public-facing adaptation of research on law, culture, identity, or social problems.",
+      "eligibility": "All undergraduate authors, including graduates within the last twelve months; any discipline if the project has a humanistic dimension.",
+      "after_graduation": "Eligible within twelve months of graduation.",
+      "graduates_allowed": true,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "fixed",
+        "date": "2026-12-31",
+        "text": "December 31, 2026",
+        "notes": "The 2027 issue call says Thursday, December 31; the weekday and issue cycle identify 2026. Cutoff time and zone are unstated."
+      },
+      "length": "At most 5,000 words; 200–300-word writer’s memo; DOC/DOCX for text. Longer theses must be adapted into standalone pieces.",
+      "review": "Undergraduate editorial review, with revision and editing support.",
+      "notes": [
+        "No simultaneous submissions or prior publication; review the rights terms before submitting.",
+        "Academic, creative, and multimodal work are considered."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://waves.clas.ufl.edu/submissions/"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2026-12-31",
+            "text": "December 31, 2026",
+            "notes": "The 2027 issue call says Thursday, December 31; the weekday and issue cycle identify 2026. Cutoff time and zone are unstated."
+          },
+          "length": "At most 5,000 words; 200–300-word writer’s memo; DOC/DOCX for text. Longer theses must be adapted into standalone pieces.",
+          "note": "",
+          "url": "https://waves.clas.ufl.edu/submissions/",
+          "graduates_allowed": true
+        }
+      ],
+      "timeline_note": "Humanities · graduates within twelve months eligible"
     },
     {
       "id": "a-priori",
@@ -70,7 +155,169 @@
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
       "external_confirmed": true,
-      "timeline_note": "Philosophy · enrolled undergraduates only"
+      "timeline_note": "Philosophy · enrolled undergraduates only",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-02",
+            "text": "January 2, 2027",
+            "notes": "The official page explicitly says Volume 10 submissions are open. No deadline time or time zone is stated."
+          },
+          "length": "1,000–8,000 words, excluding the abstract; abstract up to 300 words. Anonymous DOCX; Chicago notes-bibliography preferred.",
+          "note": "",
+          "url": "https://brownapriori.org/submission",
+          "graduates_allowed": false
+        }
+      ]
+    },
+    {
+      "id": "stanford-law-policy-review-contest",
+      "name": "Stanford Law & Policy Review Undergraduate Essay Contest",
+      "institution": "Stanford Law School",
+      "subjects": [
+        "Law",
+        "Policy & politics"
+      ],
+      "fit": "A strong capstone adaptation opportunity: propose legal reform, compare jurisdictions, or examine U.S. law against international norms.",
+      "eligibility": "Currently enrolled undergraduates at any university; existing coursework and independent-study papers are expressly eligible.",
+      "after_graduation": "Current enrollment required; no recent-graduate exception stated.",
+      "graduates_allowed": false,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "fixed",
+        "date": "2027-01-04",
+        "text": "January 4, 2027, before 11:59 p.m. PST",
+        "notes": "First- and second-place essays will be published online. This is an essay competition, not a general journal submission call."
+      },
+      "length": "2,500–5,000 words excluding footnotes; discuss at least three cases and/or law-review articles; choose one prompt. DOC/DOCX; Chicago Notes and Bibliography.",
+      "review": "Contest selection; winning authors work with SLPR editors during January and February 2027.",
+      "notes": [
+        "One submission per applicant.",
+        "Suspected AI use or plagiarism disqualifies an entry."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://law.stanford.edu/stanford-law-policy-review-slpr/2026-2027-undergraduate-essay-contest/"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Essay competition with publication"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Essay contest",
+          "type": "Essay competition with publication",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-04",
+            "text": "January 4, 2027, before 11:59 p.m. PST",
+            "notes": "First- and second-place essays will be published online. This is an essay competition, not a general journal submission call."
+          },
+          "length": "2,500–5,000 words excluding footnotes; discuss at least three cases and/or law-review articles; choose one prompt. DOC/DOCX; Chicago Notes and Bibliography.",
+          "note": "",
+          "url": "https://law.stanford.edu/stanford-law-policy-review-slpr/2026-2027-undergraduate-essay-contest/",
+          "graduates_allowed": false
+        }
+      ],
+      "timeline_note": "Essay competition with publication · 11:59 p.m. PST · coursework eligible"
+    },
+    {
+      "id": "capstone-journal-law-public-policy",
+      "name": "Capstone Journal of Law and Public Policy",
+      "institution": "University of Alabama",
+      "subjects": [
+        "Law",
+        "Policy & politics"
+      ],
+      "fit": "The 2027 journal issue is a particularly good match for a focused First Amendment paper.",
+      "eligibility": "Undergraduate scholarship from across the nation; the journal’s institutional page confirms national participation.",
+      "after_graduation": "No recent-graduate rule stated; confirm before submitting after graduation.",
+      "graduates_allowed": false,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "fixed",
+        "date": "2027-01-10",
+        "text": "January 10, 2027 — Volume X journal articles",
+        "notes": "The journal issue requires a First Amendment argument. Capstone Commentary has a separate rolling route below."
+      },
+      "length": "10–40 double-spaced pages; 12-point Times New Roman; footnotes; abstract at most 250 words. Bluebook strongly suggested.",
+      "review": "Student editorial board selection.",
+      "notes": [
+        "The First Amendment theme applies to Volume X journal articles, not all Commentary posts."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://legalresearchclub.ua.edu/journal/submit/"
+        },
+        {
+          "label": "Official journal mission and national author eligibility",
+          "url": "https://legalresearchclub.ua.edu/journal/"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Law review",
+        "Short-form legal commentary"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-10",
+            "text": "January 10, 2027 — Volume X journal articles",
+            "notes": "The journal issue requires a First Amendment argument. Capstone Commentary has a separate rolling route below."
+          },
+          "length": "10–40 double-spaced pages; 12-point Times New Roman; footnotes; abstract at most 250 words. Bluebook strongly suggested.",
+          "note": "",
+          "url": "https://legalresearchclub.ua.edu/journal/submit/",
+          "graduates_allowed": false
+        },
+        {
+          "id": "commentary",
+          "name": "Capstone Commentary",
+          "type": "Short-form legal commentary",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "Rolling submissions — Capstone Commentary",
+            "notes": "Explicitly accepts students nationwide. This route does not share the January 10 journal deadline."
+          },
+          "length": "Typically 3–10 pages; 12-point Times New Roman; endnotes; Bluebook preferred but not required.",
+          "note": "Any legal or public-policy topic; the journal issue’s First Amendment theme is a separate requirement.",
+          "url": "https://legalresearchclub.ua.edu/journal/submit/",
+          "graduates_allowed": false
+        }
+      ],
+      "timeline_note": "Law review"
     },
     {
       "id": "foundations",
@@ -106,7 +353,32 @@
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
       "external_confirmed": true,
-      "timeline_note": "Philosophy · Spring 2027 issue"
+      "timeline_note": "Philosophy · Spring 2027 issue",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-10",
+            "text": "January 10, 2027",
+            "notes": "Explicit Spring 2027 call; stated publication date April 15, 2027. No deadline time or time zone is stated."
+          },
+          "length": "2,500–5,000 words; anonymous PDF with consistent citations and full references.",
+          "note": "",
+          "url": "https://penn.manifoldapp.org/journals/foundations",
+          "graduates_allowed": false
+        }
+      ]
     },
     {
       "id": "righting-wrongs",
@@ -142,7 +414,32 @@
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
       "external_confirmed": true,
-      "timeline_note": "Human rights · May 2027 issue"
+      "timeline_note": "Human rights · May 2027 issue",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-10",
+            "text": "January 10, 2027",
+            "notes": "Explicit deadline for the May 2027 issue. The journal expects decisions by March 2027; no cutoff time or timezone stated."
+          },
+          "length": "No word/page limit stated in the call; research papers need a bibliography, a 100-word abstract, and a brief author biography. APA style; Word attachment.",
+          "note": "",
+          "url": "https://blogs.webster.edu/humanrights/call-for-papers/",
+          "graduates_allowed": false
+        }
+      ]
     },
     {
       "id": "wake-forest-undergraduate-law-review",
@@ -178,10 +475,110 @@
           "url": "https://prelaw.brown.edu/opportunities"
         }
       ],
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "graduates_allowed": false,
       "external_confirmed": false,
-      "timeline_note": "Article proposals · confirm Drexel eligibility and time zone"
+      "timeline_note": "Article proposals · confirm Drexel eligibility and time zone",
+      "publication_types": [
+        "Law review",
+        "Short-form legal commentary"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Law-review article proposals",
+          "type": "Law review",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-10",
+            "text": "January 10, 2027, 11:59 p.m. — article proposals",
+            "notes": "The call is labeled Spring 2027, but the deadline line omits the year and timezone; Brown's current advisory page corroborates that cycle. Confirm timezone and external eligibility. A separate Perspectives proposal route states rolling acceptance."
+          },
+          "length": "Propose a 4,000–5,000-word article using an abstract of at most 300 words, outline, and brief writing sample. Perspectives pieces: 1,000–1,500 words.",
+          "note": "",
+          "url": "https://wfulr.org/submit-a-proposal/",
+          "graduates_allowed": false
+        },
+        {
+          "id": "perspectives",
+          "name": "Perspectives proposals",
+          "type": "Short-form legal commentary",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "Rolling acceptance — Perspectives proposals",
+            "notes": "Propose a short reporting-style piece; confirm Drexel eligibility before applying."
+          },
+          "length": "Eventual piece: 1,000–1,500 words. Proposal: abstract up to 300 words, writing sample, and AI honor statement.",
+          "note": "This is a proposal route, not a completed-paper upload.",
+          "url": "https://wfulr.org/submit-a-proposal/",
+          "graduates_allowed": false
+        }
+      ]
+    },
+    {
+      "id": "michigan-journal-history",
+      "name": "Michigan Journal of History",
+      "institution": "University of Michigan",
+      "subjects": [
+        "History",
+        "Humanities",
+        "Law"
+      ],
+      "fit": "A legal-history course paper with a strong historical argument and an existing grade.",
+      "eligibility": "Undergraduates and students who graduated within the past semester; submissions identify the author’s university.",
+      "after_graduation": "Eligible within one semester of graduation.",
+      "graduates_allowed": true,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "fixed",
+        "date": "2027-01-15",
+        "text": "January 15, 2027",
+        "notes": "Explicit 2026–2027 call. Time and time zone are not stated."
+      },
+      "length": "10–30 pages; graded coursework with a historical theme; Chicago citations; Word file. Include course, instructor, and grade in the email.",
+      "review": "Review process not described on the submission page.",
+      "notes": [
+        "Previously published work is ineligible."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://michiganjournalhistory.wordpress.com/submissions/"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "required",
+        "grade": "B+",
+        "text": "B+ or higher. The paper must have been graded."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-15",
+            "text": "January 15, 2027",
+            "notes": "Explicit 2026–2027 call. Time and time zone are not stated."
+          },
+          "length": "10–30 pages; graded coursework with a historical theme; Chicago citations; Word file. Include course, instructor, and grade in the email.",
+          "note": "",
+          "url": "https://michiganjournalhistory.wordpress.com/submissions/",
+          "graduates_allowed": true
+        }
+      ],
+      "timeline_note": "Academic journal"
     },
     {
       "id": "midwest-journal-undergraduate-research",
@@ -219,7 +616,168 @@
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
       "external_confirmed": true,
-      "timeline_note": "All disciplines · 2027 issue"
+      "timeline_note": "All disciplines · 2027 issue",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-15",
+            "text": "January 15, 2027",
+            "notes": "Explicit deadline for the 18th issue (2027); early submissions encouraged. No cutoff time or timezone stated."
+          },
+          "length": "5-35 double-spaced pages, excluding bibliography and graphics; abstract up to 200 words; normally a Word file. MLA, APA, or Chicago.",
+          "note": "",
+          "url": "https://www.monmouthcollege.edu/mjur/call-for-papers/",
+          "graduates_allowed": true
+        }
+      ]
+    },
+    {
+      "id": "yale-historical-review",
+      "name": "Yale Historical Review",
+      "institution": "Student-run journal at Yale",
+      "subjects": [
+        "History",
+        "Humanities",
+        "Law"
+      ],
+      "fit": "A substantial legal or constitutional history paper developed for undergraduate credit.",
+      "eligibility": "Students from any institution; papers must come from an undergraduate class or supervised independent study for credit.",
+      "after_graduation": "Recent graduates may submit papers written before graduation; no exact cutoff stated.",
+      "graduates_allowed": true,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "fixed",
+        "date": "2027-01-17",
+        "text": "January 17, 2027, 11:59 p.m.",
+        "notes": "Spring 2027 deadline announced; submission portal is still forthcoming. Time zone is not stated."
+      },
+      "length": "15–80 double-spaced pages; anonymous file; one submission per semester.",
+      "review": "Selected essays undergo editing by professors and undergraduate editors.",
+      "notes": [
+        "A paper previously submitted to the Review or published elsewhere is ineligible.",
+        "Prepare the manuscript while monitoring the page for its submission link."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://yalehistoricalreview.ghost.io/howtogetinvolved/"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "conditional",
+        "grade": "A",
+        "text": "If the paper has been graded, it must have received the equivalent of an A."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-17",
+            "text": "January 17, 2027, 11:59 p.m.",
+            "notes": "Spring 2027 deadline announced; submission portal is still forthcoming. Time zone is not stated."
+          },
+          "length": "15–80 double-spaced pages; anonymous file; one submission per semester.",
+          "note": "",
+          "url": "https://yalehistoricalreview.ghost.io/howtogetinvolved/",
+          "graduates_allowed": true
+        }
+      ],
+      "timeline_note": "Academic journal"
+    },
+    {
+      "id": "apollon",
+      "name": "Apollon Undergraduate Journal",
+      "institution": "Digital humanities journal",
+      "subjects": [
+        "Humanities",
+        "Ethics",
+        "History",
+        "Interdisciplinary"
+      ],
+      "fit": "A revised humanities course paper in jurisprudence, legal theory, or social justice.",
+      "eligibility": "Undergraduates whose humanities research was produced as coursework for a grade; students across institutions are eligible.",
+      "after_graduation": "No explicit recent-graduate rule stated; confirm before submitting after graduation.",
+      "graduates_allowed": false,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "fixed",
+        "date": "2027-01-19",
+        "text": "January 19, 2027 — Spring 2027 issue",
+        "notes": "Later issues also accept submissions on a rolling basis; that separate route is listed below."
+      },
+      "length": "Feature papers 2,000–6,000 words; Chicago style; separate cover information; course name required.",
+      "review": "Blind editorial reading and undergraduate peer readers, with revisions when appropriate.",
+      "notes": [
+        "No simultaneous submissions.",
+        "AI-assisted editing requires disclosure; substantially AI-generated work is not accepted."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://www.apollonejournal.org/submit-your-work"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "graded_no_cutoff",
+        "grade": null,
+        "text": "Graded coursework required, but no minimum letter grade is stated."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-19",
+            "text": "January 19, 2027 — Spring 2027 issue",
+            "notes": "Later issues also accept submissions on a rolling basis; that separate route is listed below."
+          },
+          "length": "Feature papers 2,000–6,000 words; Chicago style; separate cover information; course name required.",
+          "note": "",
+          "url": "https://www.apollonejournal.org/submit-your-work",
+          "graduates_allowed": false
+        },
+        {
+          "id": "later-issues",
+          "name": "Research for later issues",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "Rolling submissions for later issues",
+            "notes": "The January 19 deadline applies specifically to Issue XXIV / Spring 2027."
+          },
+          "length": "Feature papers 2,000–6,000 words; Chicago style; separate cover information; course name required.",
+          "note": "Same coursework, format, and review requirements as the main research route.",
+          "url": "https://www.apollonejournal.org/submit-your-work",
+          "graduates_allowed": false
+        }
+      ],
+      "timeline_note": "Academic journal"
     },
     {
       "id": "amherst-college-law-review",
@@ -258,7 +816,32 @@
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
       "external_confirmed": true,
-      "timeline_note": "Interdisciplinary legal research · end of day; time zone unstated"
+      "timeline_note": "Interdisciplinary legal research · end of day; time zone unstated",
+      "publication_types": [
+        "Law review"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-22",
+            "text": "January 22, 2027, end of day",
+            "notes": "2026–27 publication. Timezone not stated. The current call encourages early submissions on a first-come, first-served basis."
+          },
+          "length": "Recommended 15–40 pages; submit the form and an unpublished paper.",
+          "note": "",
+          "url": "https://amherstlawreview.wordpress.com/format-guidelines/",
+          "graduates_allowed": false
+        }
+      ]
     },
     {
       "id": "meditations",
@@ -294,7 +877,32 @@
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
       "external_confirmed": true,
-      "timeline_note": "Philosophy · confirm the inconsistent issue label"
+      "timeline_note": "Philosophy · confirm the inconsistent issue label",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-22",
+            "text": "January 22, 2027",
+            "notes": "The essay-submission FAQ explicitly supplies this date but labels the issue the '2026 Journal'; confirm the cycle label with editors. No time zone is stated."
+          },
+          "length": "2,500–6,000 words. Anonymous manuscript plus a separate Word cover page with name, email, college, major/year, title, and optional abstract.",
+          "note": "",
+          "url": "https://philosophy.ucla.edu/undergraduate/meditations-journal/",
+          "graduates_allowed": false
+        }
+      ]
     },
     {
       "id": "prometheus",
@@ -334,7 +942,32 @@
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
       "external_confirmed": true,
-      "timeline_note": "Philosophy · 2027 edition"
+      "timeline_note": "Philosophy · 2027 edition",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-01-31",
+            "text": "January 31, 2027",
+            "notes": "Explicitly open for the 2027 edition. Decisions expected by mid-March and publication in summer 2027. No deadline time or time zone stated."
+          },
+          "length": "Up to 6,000 words including footnotes but excluding abstract and references; 100–200-word abstract. Anonymous PDF, English, double-spaced, 12-point font.",
+          "note": "",
+          "url": "https://prometheus.students.jh.edu/?page_id=192",
+          "graduates_allowed": false
+        }
+      ]
     },
     {
       "id": "proteus",
@@ -370,7 +1003,108 @@
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
       "external_confirmed": true,
-      "timeline_note": "Critical and humanities essays · 11:59 p.m.; time zone unstated"
+      "timeline_note": "Critical and humanities essays · 11:59 p.m.; time zone unstated",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-02-01",
+            "text": "February 1, 2027, 11:59 p.m.",
+            "notes": "Explicit deadline for the 2026–2027 edition. Time zone not specified; late submissions are not accepted."
+          },
+          "length": "Scholarly or critical papers 1,800–3,000 words; at least two critical sources and a bibliography. Anonymous DOCX, double-spaced, 12-point; MLA or Chicago.",
+          "note": "",
+          "url": "https://sites.rutgers.edu/proteusjournal/submission-guidelines/",
+          "graduates_allowed": true
+        }
+      ]
+    },
+    {
+      "id": "yale-review-international-studies",
+      "name": "Yale Review of International Studies",
+      "institution": "Yale International Relations Association",
+      "subjects": [
+        "Law",
+        "Policy & politics",
+        "Interdisciplinary"
+      ],
+      "fit": "International law, human rights, comparative policy, and other international-affairs research.",
+      "eligibility": "The Spring Issue and online submissions accept undergraduates worldwide, including U.S.-based students.",
+      "after_graduation": "Undergraduate eligibility stated; no recent-graduate exception stated.",
+      "graduates_allowed": false,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "fixed",
+        "date": "2027-02-19",
+        "text": "February 19, 2027 — Spring Issue",
+        "notes": "This Spring Issue route is open worldwide. The separate Global Issue excludes authors at U.S. universities; the Acheson Issue is Yale-only."
+      },
+      "length": "Print: 2,000–8,000 words; longer papers may need excerpts. Online comments and analysis have a separate 500–2,500-word rolling route.",
+      "review": "Editorial selection; top print submissions and selected online pieces are published.",
+      "notes": [
+        "Do not use the Global Issue, Acheson Issue, or high-school contest as a Drexel undergraduate submission route.",
+        "The AI policy prohibits generation/editing and also requests disclosure of any use; read it in full."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://yris.yira.org/submission-guidelines/"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Academic journal",
+        "Short-form legal commentary"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Spring Issue research papers",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "fixed",
+            "date": "2027-02-19",
+            "text": "February 19, 2027 — Spring Issue",
+            "notes": "This Spring Issue route is open worldwide. The separate Global Issue excludes authors at U.S. universities; the Acheson Issue is Yale-only."
+          },
+          "length": "2,000–8,000 words; longer work may need excerpts; undergraduate international-affairs research.",
+          "note": "",
+          "url": "https://yris.yira.org/submission-guidelines/",
+          "graduates_allowed": false
+        },
+        {
+          "id": "online",
+          "name": "Online comments and analysis",
+          "type": "Short-form legal commentary",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "Rolling online submissions",
+            "notes": "Undergraduates worldwide are eligible; this is distinct from issue-specific print restrictions."
+          },
+          "length": "500–2,500 words; current international-affairs analysis, commentary, or reviews.",
+          "note": "Drexel students are eligible for this online route and the Spring Issue, not the Global or Acheson issues.",
+          "url": "https://yris.yira.org/submission-guidelines/",
+          "graduates_allowed": false
+        }
+      ],
+      "timeline_note": "Academic journal"
     },
     {
       "id": "american-journal-undergraduate-research",
@@ -414,7 +1148,32 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "No submission deadlines",
+            "notes": "The journal explicitly states that there are no deadlines; review begins after a complete submission and mentor approval."
+          },
+          "length": "No fixed word limit; typical article length for the discipline. Submit editable manuscript plus PDF and follow AJUR style; rework a thesis into an article.",
+          "note": "",
+          "url": "https://ajuronline.org/submissions/",
+          "graduates_allowed": true
+        }
+      ]
     },
     {
       "id": "john-jay-undergraduate-law-review",
@@ -448,9 +1207,50 @@
           "url": "https://johnjayulr.org/submissions/"
         }
       ],
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "graduates_allowed": true,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Law review",
+        "Short-form legal commentary"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "Rolling review",
+            "notes": "The official submission page explicitly states rolling review; no issue-specific closing date posted."
+          },
+          "length": "5,000–7,500 words excluding citations and bibliography; Word file; 200-word abstract; Bluebook or accepted Chicago citations.",
+          "note": "",
+          "url": "https://johnjayulr.org/submissions/",
+          "graduates_allowed": true
+        },
+        {
+          "id": "forum",
+          "name": "Forum essays and commentary",
+          "type": "Short-form legal commentary",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "Rolling review — Forum",
+            "notes": "Separate from the longer Journal article route; submit through the portal."
+          },
+          "length": "Approximately 2,000–5,000 words; Word file; 50–100-word abstract; Bluebook or accepted Chicago endnotes.",
+          "note": "",
+          "url": "https://johnjayulr.org/submissions/",
+          "graduates_allowed": true
+        }
+      ]
     },
     {
       "id": "jurse",
@@ -495,7 +1295,32 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "Always accepting submissions",
+            "notes": "The current site reports about nine months to an initial decision, followed by an average 10-16 weeks of review if initially accepted."
+          },
+          "length": "Research manuscripts normally 12-25 double-spaced pages; Word (.doc/.docx), not PDF. Ask the editor about counting references because the page's instructions differ on this detail.",
+          "note": "",
+          "url": "https://www.jurpress.org/submissionguidelines",
+          "graduates_allowed": true
+        }
+      ]
     },
     {
       "id": "pi-sigma-alpha-journal",
@@ -533,7 +1358,32 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "Rolling; March 5 spring cutoff and September 15 fall cutoff",
+            "notes": "Current St. Olaf host publishes these standing cutoffs without years. Papers after a cutoff move to the next edition. Confirm the intended 2027 issue; older directories list different dates from the former host."
+          },
+          "length": "Maximum 35 double-spaced pages including references, tables, figures, and appendices; abstract about 150 words; APSA style.",
+          "note": "",
+          "url": "https://wp.stolaf.edu/poli-sci/pi-sigma-alpha-undergraduate-journal-of-politics/",
+          "graduates_allowed": true
+        }
+      ]
     },
     {
       "id": "stony-brook-history",
@@ -566,7 +1416,168 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
-      "external_confirmed": false
+      "external_confirmed": false,
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "rolling",
+            "date": null,
+            "text": "Rolling submissions",
+            "notes": "The university page explicitly states rolling submissions, with web articles and a yearly print release in fall. No year-specific cutoff is supplied."
+          },
+          "length": "Historical essays, interviews, book reviews, and other formats. Public page does not specify manuscript length or citation style; request guidelines.",
+          "note": "",
+          "url": "https://www.stonybrook.edu/history/making-history/undergraduate-journal.html",
+          "graduates_allowed": false
+        }
+      ]
+    },
+    {
+      "id": "adelphi-undergraduate-law-review",
+      "name": "Adelphi Undergraduate Law Review",
+      "institution": "Adelphi University",
+      "subjects": [
+        "Law",
+        "Policy & politics",
+        "Interdisciplinary"
+      ],
+      "fit": "Legal articles and shorter analyses with broad author eligibility.",
+      "eligibility": "Undergraduates, graduates, and faculty from universities worldwide are explicitly welcome.",
+      "after_graduation": "Graduates are expressly eligible; no specific elapsed-time limit stated.",
+      "graduates_allowed": true,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "unknown",
+        "date": null,
+        "text": "Spring 2026 closed; next call not verified",
+        "notes": "The page says Spring 2026 is closed and does not announce a usable next deadline."
+      },
+      "length": "No strict overall length; short analyses of 500–2,000 words and longer papers are discussed. DOC/DOCX; cover page and 250-word abstract.",
+      "review": "Two-tiered blind review followed by an editorial-team revision process.",
+      "notes": [
+        "APA, MLA, or Chicago citations may be submitted; accepted work must convert to Bluebook with editorial support."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://sites.google.com/adelphi.edu/aulr/submissions"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Law review",
+        "Short-form legal commentary"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Spring 2026 closed; next call not verified",
+            "notes": "The page says Spring 2026 is closed and does not announce a usable next deadline."
+          },
+          "length": "No strict overall length; short analyses of 500–2,000 words and longer papers are discussed. DOC/DOCX; cover page and 250-word abstract.",
+          "note": "",
+          "url": "https://sites.google.com/adelphi.edu/aulr/submissions",
+          "graduates_allowed": true
+        },
+        {
+          "id": "short-analyses",
+          "name": "Short analyses and commentaries in the same journal",
+          "type": "Short-form legal commentary",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Spring 2026 closed; next call not verified",
+            "notes": "The page says Spring 2026 is closed and does not announce a usable next deadline."
+          },
+          "length": "The FAQ discusses articles and analyses of 500–2,000 words; the same Word, abstract, and citation rules apply.",
+          "note": "This is a shorter submission to the same law review, not a separately advertised blog or rolling call.",
+          "url": "https://sites.google.com/adelphi.edu/aulr/submissions",
+          "graduates_allowed": true
+        }
+      ],
+      "timeline_note": "Law review"
+    },
+    {
+      "id": "clios-scroll",
+      "name": "Clio’s Scroll: The Berkeley Undergraduate History Journal",
+      "institution": "University of California, Berkeley",
+      "subjects": [
+        "History",
+        "Humanities",
+        "Law"
+      ],
+      "fit": "A historical research paper making an original contribution, including legal or constitutional history.",
+      "eligibility": "Undergraduates and graduates within three years from any university, including internationally; work must have been written as an undergraduate.",
+      "after_graduation": "Eligible within three years of graduation for work written as an undergraduate.",
+      "graduates_allowed": true,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "unknown",
+        "date": null,
+        "text": "Fall 2026 closed; check for Spring 2027 call",
+        "notes": "The page says to check back in December but has no confirmed Spring 2027 date. Typical annual windows are not guaranteed deadlines."
+      },
+      "length": "15–50 total pages including bibliography; Chicago style; anonymous Word document; 100–150-word abstract and up to five keywords.",
+      "review": "Anonymous editorial selection.",
+      "notes": [
+        "One paper per issue; disclose simultaneous review.",
+        "Generative AI is prohibited throughout research, writing, editing, and source formatting.",
+        "One old cover-page example still says Fall 2020; confirm current instructions."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://www.ocf.berkeley.edu/~clios/submissions/"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Fall 2026 closed; check for Spring 2027 call",
+            "notes": "The page says to check back in December but has no confirmed Spring 2027 date. Typical annual windows are not guaranteed deadlines."
+          },
+          "length": "15–50 total pages including bibliography; Chicago style; anonymous Word document; 100–150-word abstract and up to five keywords.",
+          "note": "",
+          "url": "https://www.ocf.berkeley.edu/~clios/submissions/",
+          "graduates_allowed": true
+        }
+      ],
+      "timeline_note": "Academic journal"
     },
     {
       "id": "columbia-undergraduate-law-review",
@@ -602,7 +1613,32 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Law review"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Fall 2026 closed; Spring 2027 call coming soon",
+            "notes": "The official page explicitly says Fall 2026 is closed. No Spring 2027 deadline has been announced on that page."
+          },
+          "length": "Typically 15–25 double-spaced pages excluding citations; Word document, Chicago endnotes, Works Cited, and 250-word abstract.",
+          "note": "",
+          "url": "https://www.culawreview.org/submissions",
+          "graduates_allowed": true
+        }
+      ]
     },
     {
       "id": "ethica",
@@ -638,7 +1674,32 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Published annual window: December 1–February 1",
+            "notes": "This is a recurring window, not a year-specific confirmed 2027 deadline. Confirm the current journal issue with editors. The separate blog accepts submissions year-round."
+          },
+          "length": "Journal papers 3,000–6,000 words; reviews 1,000–2,000. Abstract 100–300 words. Word count excludes abstract, title, footnotes, and bibliography. Chicago 17 author-date; DOC preferred, PDF accepted.",
+          "note": "",
+          "url": "https://www.ethicajournal.com/submissions",
+          "graduates_allowed": true
+        }
+      ]
     },
     {
       "id": "jurh",
@@ -678,7 +1739,32 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Student submissions reopen early 2027; date not announced",
+            "notes": "The submissions page says Summer 2026 submissions are closed. A November 1 deadline shown on the site is for guest-editor proposals, not student articles; do not use it as a student deadline."
+          },
+          "length": "Articles 4,000-10,000 words, Word format and MLA style; book reviews 1,000-1,500 words.",
+          "note": "",
+          "url": "https://jurh.net/submission-information-guidelines/",
+          "graduates_allowed": true
+        }
+      ]
     },
     {
       "id": "penn-undergraduate-law-journal",
@@ -722,7 +1808,32 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Law review"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "25th issue advertised as open; current deadline unconfirmed",
+            "notes": "The homepage announces submissions for issue 25, but the detailed submissions page still gives the expired August 30, 2026 deadline for issue 24. Check the current form or ask editors; do not reuse the old deadline."
+          },
+          "length": "20–100+ double-spaced pages excluding citations and works cited; submit a senior thesis in full rather than excerpts.",
+          "note": "",
+          "url": "https://www.pulj.org/",
+          "graduates_allowed": true
+        }
+      ]
     },
     {
       "id": "reinvention",
@@ -762,7 +1873,32 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": true,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Core submissions open; no closing date listed",
+            "notes": "Core issues publish in April and October; current guidance warns of a 3-6 month reading delay. A separate AI/final-year-research special issue closes early January 2027, but an exact day is not supplied on the submission page."
+          },
+          "length": "Core research articles 2,000-5,000 words, excluding abstract, references, and appendices; core critical reflections 1,000-2,000 words. Special-issue formats differ.",
+          "note": "",
+          "url": "https://reinventionjournal.org/index.php/reinvention/about/submissions",
+          "graduates_allowed": true
+        }
+      ]
     },
     {
       "id": "fsu-undergraduate-law-review",
@@ -793,9 +1929,50 @@
           "url": "https://ulrfsu.org/external-submissions/"
         }
       ],
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "graduates_allowed": false,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Law review",
+        "Short-form legal commentary"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Semester-start submissions; exact deadline not posted",
+            "notes": "The external-submissions page describes consideration at the start of each semester, without a dated external deadline. The separate staff-recruitment page's Spring 2027 opening is not an external-paper deadline."
+          },
+          "length": "At least ten pages; follow the linked external-submission rules and style guide.",
+          "note": "",
+          "url": "https://ulrfsu.org/external-submissions/",
+          "graduates_allowed": false
+        },
+        {
+          "id": "blog",
+          "name": "Short-form blog submissions",
+          "type": "Short-form legal commentary",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Semester-start blog consideration; exact date not stated",
+            "notes": "External short-form and long-form submissions are considered at the start of each semester."
+          },
+          "length": "At most five pages; follow the linked external-submission rules and style guide.",
+          "note": "",
+          "url": "https://ulrfsu.org/external-submissions/",
+          "graduates_allowed": false
+        }
+      ]
     },
     {
       "id": "virginia-tech-undergraduate-law-review",
@@ -828,7 +2005,231 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Law review"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Submission form available; no closing date stated",
+            "notes": "A live form link does not establish rolling review; the page does not give a dated deadline or explicitly promise year-round acceptance."
+          },
+          "length": "No length limit stated on the public guide; completed draft, 150–250-word abstract, and explanation of the argument required.",
+          "note": "",
+          "url": "https://www.vtulr.org/submit",
+          "graduates_allowed": false
+        }
+      ]
+    },
+    {
+      "id": "penn-bioethics-journal",
+      "name": "Penn Bioethics Journal",
+      "institution": "University of Pennsylvania",
+      "subjects": [
+        "Law",
+        "Ethics",
+        "Interdisciplinary"
+      ],
+      "fit": "A particularly relevant venue for health law, medical regulation, reproductive rights, and bioethics.",
+      "eligibility": "Authors must attend an accredited institution and be current undergraduates or meet the recent-graduate publication-date rule.",
+      "after_graduation": "Less than one year may have elapsed since graduation at the potential publication date, not merely the submission date.",
+      "graduates_allowed": true,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "past",
+        "date": "2026-02-18",
+        "text": "Last announced: February 18, 2026, 11:59 p.m. EST (passed)",
+        "notes": "This is the old Spring 2026 call. No 2027 deadline is verified."
+      },
+      "length": "At least 2,000 words excluding abstract, headers, footnotes, and references; author-date Chicago; double-spaced DOC/DOCX; signed author agreement.",
+      "review": "The journal describes itself as peer reviewed.",
+      "notes": [
+        "Ask about the prospective publication date before relying on recent-graduate eligibility."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://pennbioethicsjournal.com/submit/"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "past",
+            "date": "2026-02-18",
+            "text": "Last announced: February 18, 2026, 11:59 p.m. EST (passed)",
+            "notes": "This is the old Spring 2026 call. No 2027 deadline is verified."
+          },
+          "length": "At least 2,000 words excluding abstract, headers, footnotes, and references; author-date Chicago; double-spaced DOC/DOCX; signed author agreement.",
+          "note": "",
+          "url": "https://pennbioethicsjournal.com/submit/",
+          "graduates_allowed": true
+        }
+      ],
+      "timeline_note": "Academic journal"
+    },
+    {
+      "id": "duke-undergraduate-law-review",
+      "name": "Duke Undergraduate Law Review",
+      "institution": "Duke University",
+      "subjects": [
+        "Law",
+        "Policy & politics",
+        "Interdisciplinary"
+      ],
+      "fit": "Long-form legal scholarship, including interdisciplinary senior papers.",
+      "eligibility": "Undergraduates and recent college graduates from all institutions are expressly invited.",
+      "after_graduation": "Recent graduates accepted; no precise graduation cutoff stated.",
+      "graduates_allowed": true,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "past",
+        "date": "2026-09-11",
+        "text": "Last announced: September 11, 2026, 11:59 p.m. ET (passed)",
+        "notes": "Fall 2026 deadline has passed; no later call verified on this page."
+      },
+      "length": "Usually 15–20 pages excluding references; DOC/DOCX, Chicago endnotes and Works Cited; abstract at most 250 words.",
+      "review": "Editorial review and revision with selected authors.",
+      "notes": [
+        "Multiple submissions allowed; notify editors if another publication accepts the paper.",
+        "Previously published papers are not republished."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://www.dukeundergraduatelawreview.com/new-page-4"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Law review"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "past",
+            "date": "2026-09-11",
+            "text": "Last announced: September 11, 2026, 11:59 p.m. ET (passed)",
+            "notes": "Fall 2026 deadline has passed; no later call verified on this page."
+          },
+          "length": "Usually 15–20 pages excluding references; DOC/DOCX, Chicago endnotes and Works Cited; abstract at most 250 words.",
+          "note": "",
+          "url": "https://www.dukeundergraduatelawreview.com/new-page-4",
+          "graduates_allowed": true
+        }
+      ],
+      "timeline_note": "Law review"
+    },
+    {
+      "id": "georgetown-undergraduate-law-review",
+      "name": "Georgetown University Undergraduate Law Review",
+      "institution": "Georgetown University",
+      "subjects": [
+        "Law",
+        "Policy & politics",
+        "History"
+      ],
+      "fit": "A broad long-form legal research outlet, with a separate short blog route.",
+      "eligibility": "The journal recruits writing from students at universities nationwide; submission instructions request university and class information.",
+      "after_graduation": "No specific recent-graduate rule stated; confirm with editors.",
+      "graduates_allowed": false,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "past",
+        "date": "2026-11-15",
+        "text": "Last announced: November 15, 2026, 11:59 p.m. (passed)",
+        "notes": "Volume XIII deadline for Spring 2027 has passed. The separate blog has a seasonal submission rule, not this deadline."
+      },
+      "length": "Law review: 15–60 double-spaced pages, footnotes/endnotes, Word attachment, abstract at most 150 words.",
+      "review": "Editorial-board evaluation and editing of selected work.",
+      "notes": [
+        "Use the submission page rather than the homepage’s older Volume XII call.",
+        "AI-produced submissions are prohibited."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://guulr.com/submission-requirements/"
+        },
+        {
+          "label": "Official national author scope and blog description",
+          "url": "https://guulr.com/"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Law review",
+        "Short-form legal commentary"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "past",
+            "date": "2026-11-15",
+            "text": "Last announced: November 15, 2026, 11:59 p.m. (passed)",
+            "notes": "Volume XIII deadline for Spring 2027 has passed. The separate blog has a seasonal submission rule, not this deadline."
+          },
+          "length": "Law review: 15–60 double-spaced pages, footnotes/endnotes, Word attachment, abstract at most 150 words.",
+          "note": "",
+          "url": "https://guulr.com/submission-requirements/",
+          "graduates_allowed": false
+        },
+        {
+          "id": "blog",
+          "name": "GUULR Blog",
+          "type": "Short-form legal commentary",
+          "deadline": {
+            "type": "unknown",
+            "date": null,
+            "text": "Seasonal blog window; no submissions May 1–August 31",
+            "notes": "This standing blackout rule is not a dated current call or an explicit promise of rolling review."
+          },
+          "length": "At most five double-spaced pages; cite at least one case or law; footnotes; Google Document attachment.",
+          "note": "The expired November 15 law-review deadline does not describe this blog route.",
+          "url": "https://guulr.com/submission-requirements/",
+          "graduates_allowed": false
+        }
+      ],
+      "timeline_note": "Law review"
     },
     {
       "id": "tulane-policy-political-economy",
@@ -868,7 +2269,210 @@
       ],
       "checked_at": "2026-12-23",
       "graduates_allowed": false,
-      "external_confirmed": true
+      "external_confirmed": true,
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "not_recorded",
+        "grade": null,
+        "text": "No grade restriction recorded; check the current submission rules."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "past",
+            "date": "2026-11-30",
+            "text": "Last announced deadline: November 30, 2026 (passed)",
+            "notes": "For the Spring 2027/sixth edition. The journal page still says accepting but also says the form closes November 30; Princeton's official call supplies the year. Ask editors about the next cycle instead of treating this as currently open."
+          },
+          "length": "Up to 10,000 words; anonymized Google Doc; Chicago-style footnotes.",
+          "note": "",
+          "url": "https://www.thetulanejournal.org/submit",
+          "graduates_allowed": false
+        }
+      ]
+    },
+    {
+      "id": "usc-journal-law-society",
+      "name": "USC Journal of Law and Society",
+      "institution": "University of Southern California",
+      "subjects": [
+        "Law",
+        "Policy & politics",
+        "Interdisciplinary"
+      ],
+      "fit": "Course-based research that engages meaningfully with U.S. law.",
+      "eligibility": "Undergraduate authors from any university, major, or program; original research previously submitted for a university course.",
+      "after_graduation": "No recent-graduate rule stated; confirm before submitting after graduation.",
+      "graduates_allowed": false,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "past",
+        "date": "2026-11-30",
+        "text": "Last announced: November 30, 2026, 11:59 p.m. PT (passed)",
+        "notes": "The 2026–2027 call is past its cutoff. Rolling consideration within that call does not mean submissions remain open indefinitely."
+      },
+      "length": "At least ten double-spaced pages; original university coursework engaging U.S. law.",
+      "review": "Collaborative editorial consideration and editing with selected authors.",
+      "notes": [
+        "Do not confuse associate-editor recruitment with manuscript submissions.",
+        "Selected authors complete an AI disclosure contract."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://uscjournal.wixsite.com/uscjls/general-clean"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Law review"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "past",
+            "date": "2026-11-30",
+            "text": "Last announced: November 30, 2026, 11:59 p.m. PT (passed)",
+            "notes": "The 2026–2027 call is past its cutoff. Rolling consideration within that call does not mean submissions remain open indefinitely."
+          },
+          "length": "At least ten double-spaced pages; original university coursework engaging U.S. law.",
+          "note": "",
+          "url": "https://uscjournal.wixsite.com/uscjls/general-clean",
+          "graduates_allowed": false
+        }
+      ],
+      "timeline_note": "Law review"
+    },
+    {
+      "id": "yale-undergraduate-law-journal",
+      "name": "Yale Undergraduate Law Journal",
+      "institution": "Student-run journal at Yale",
+      "subjects": [
+        "Law",
+        "Policy & politics"
+      ],
+      "fit": "Long-form research addressing a compelling legal issue.",
+      "eligibility": "Undergraduate students in the United States and abroad may submit.",
+      "after_graduation": "No recent-graduate rule stated; confirm before submitting after graduation.",
+      "graduates_allowed": false,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "past",
+        "date": "2026-11-30",
+        "text": "Last announced: November 30, 2026, 11:59 p.m. (passed)",
+        "notes": "The posted cycle is closed by date; a next-cycle deadline is not announced. Time zone is unstated."
+      },
+      "length": "Approximately 15 or more pages; follow the linked YULJ Submission and Style Guide.",
+      "review": "Review details are not stated on the public submission page.",
+      "notes": [
+        "Use the linked style guide before preparing a manuscript."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://www.yaleundergraduatelawjournal.com/submit-your-writing"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Law review"
+      ],
+      "minimum_grade": {
+        "status": "not_stated",
+        "grade": null,
+        "text": "No minimum grade stated in the reviewed submission page."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Law review",
+          "deadline": {
+            "type": "past",
+            "date": "2026-11-30",
+            "text": "Last announced: November 30, 2026, 11:59 p.m. (passed)",
+            "notes": "The posted cycle is closed by date; a next-cycle deadline is not announced. Time zone is unstated."
+          },
+          "length": "Approximately 15 or more pages; follow the linked YULJ Submission and Style Guide.",
+          "note": "",
+          "url": "https://www.yaleundergraduatelawjournal.com/submit-your-writing",
+          "graduates_allowed": false
+        }
+      ],
+      "timeline_note": "Law review"
+    },
+    {
+      "id": "vanderbilt-historical-review",
+      "name": "Vanderbilt Historical Review",
+      "institution": "Vanderbilt University",
+      "subjects": [
+        "History",
+        "Humanities",
+        "Law"
+      ],
+      "fit": "Original legal, constitutional, or social history developed into a substantive research article.",
+      "eligibility": "Current call welcomes students from four-year institutions and graduates within the past year; a separate current-enrollment sentence conflicts with that rule.",
+      "after_graduation": "The call and article rules allow graduates within one year; confirm the conflicting current-enrollment sentence with editors.",
+      "graduates_allowed": true,
+      "external_confirmed": true,
+      "deadline": {
+        "type": "past",
+        "date": "2026-12-04",
+        "text": "Last announced: December 4, 2026 (passed)",
+        "notes": "The Fall 2026–Spring 2027 call’s deadline has passed despite its “open” heading. Rolling decision notices are not rolling submission permission."
+      },
+      "length": "10–30 pages excluding Works Cited and abstract; 100–200-word abstract; Chicago footnotes; anonymous DOC/DOCX; one substantive article per issue.",
+      "review": "Review process not detailed on the submission page.",
+      "notes": [
+        "Previously published work and citations to class lectures are not allowed."
+      ],
+      "sources": [
+        {
+          "label": "Official submission rules and current call",
+          "url": "https://www.vanderbilthistoricalreview.com/submit-now"
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "publication_types": [
+        "Academic journal"
+      ],
+      "minimum_grade": {
+        "status": "conditional",
+        "grade": "A-",
+        "text": "A−, A, or A+ if the paper was completed for a course."
+      },
+      "routes": [
+        {
+          "id": "main",
+          "name": "Journal articles",
+          "type": "Academic journal",
+          "deadline": {
+            "type": "past",
+            "date": "2026-12-04",
+            "text": "Last announced: December 4, 2026 (passed)",
+            "notes": "The Fall 2026–Spring 2027 call’s deadline has passed despite its “open” heading. Rolling decision notices are not rolling submission permission."
+          },
+          "length": "10–30 pages excluding Works Cited and abstract; 100–200-word abstract; Chicago footnotes; anonymous DOC/DOCX; one substantive article per issue.",
+          "note": "",
+          "url": "https://www.vanderbilthistoricalreview.com/submit-now",
+          "graduates_allowed": true
+        }
+      ],
+      "timeline_note": "Academic journal"
     }
-  ]
+  ],
+  "updated_at": "2026-12-24"
 }

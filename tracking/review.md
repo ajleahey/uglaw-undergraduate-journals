@@ -4,28 +4,45 @@
 
 Automated fetches and fingerprints are not editorial verification. No eligibility or deadline facts were inferred.
 
-Published facts were last researched 2026-12-23.
+Individual editorial check dates range from 2026-12-23 to 2026-12-24.
 
-Source checks: 36. New baselines are not claimed as source changes.
+Source checks: 53. New baselines are not claimed as source changes.
+
+## Website mirror check
+
+- [ ] Website data could not be refreshed: national-undergraduate-law-review: invalid publication types.
 
 ## Items needing editorial review
 
 - [ ] **[National Undergraduate Law Review](https://uglaw.1jd.org/ugjournals/#national-undergraduate-law-review)** (editorially checked 2026-12-23)
-  - Deadline in 7 days: December 31, 2026, 11:59 p.m. Central Time
+  - Journal articles: deadline in 7 days: December 31, 2026, 11:59 p.m. Central Time
+- [ ] **[Waves: An Undergraduate Journal](https://uglaw.1jd.org/ugjournals/#waves)** (editorially checked 2026-12-24)
+  - Journal articles: deadline in 7 days: December 31, 2026
 - [ ] **[A Priori](https://uglaw.1jd.org/ugjournals/#a-priori)** (editorially checked 2026-12-23)
-  - Deadline in 9 days: January 2, 2027
+  - Journal articles: deadline in 9 days: January 2, 2027
+- [ ] **[Stanford Law & Policy Review Undergraduate Essay Contest](https://uglaw.1jd.org/ugjournals/#stanford-law-policy-review-contest)** (editorially checked 2026-12-24)
+  - Essay contest: deadline in 11 days: January 4, 2027, before 11:59 p.m. PST
+- [ ] **[Capstone Journal of Law and Public Policy](https://uglaw.1jd.org/ugjournals/#capstone-journal-law-public-policy)** (editorially checked 2026-12-24)
+  - Journal articles: deadline in 17 days: January 10, 2027 — Volume X journal articles
+  - Source check unavailable: https://legalresearchclub.ua.edu/journal/submit/ (HTTP 403; manual browser check needed.)
 - [ ] **[Foundations](https://uglaw.1jd.org/ugjournals/#foundations)** (editorially checked 2026-12-23)
-  - Deadline in 17 days: January 10, 2027
+  - Journal articles: deadline in 17 days: January 10, 2027
 - [ ] **[Righting Wrongs: A Journal of Human Rights](https://uglaw.1jd.org/ugjournals/#righting-wrongs)** (editorially checked 2026-12-23)
-  - Deadline in 17 days: January 10, 2027
-- [ ] **[Wake Forest Undergraduate Law Review](https://uglaw.1jd.org/ugjournals/#wake-forest-undergraduate-law-review)** (editorially checked 2026-12-23)
-  - Deadline in 17 days: January 10, 2027, 11:59 p.m. — article proposals
+  - Journal articles: deadline in 17 days: January 10, 2027
+- [ ] **[Wake Forest Undergraduate Law Review](https://uglaw.1jd.org/ugjournals/#wake-forest-undergraduate-law-review)** (editorially checked 2026-12-24)
+  - Law-review article proposals: deadline in 17 days: January 10, 2027, 11:59 p.m. — article proposals
+- [ ] **[Michigan Journal of History](https://uglaw.1jd.org/ugjournals/#michigan-journal-history)** (editorially checked 2026-12-24)
+  - Journal articles: deadline in 22 days: January 15, 2027
 - [ ] **[Midwest Journal of Undergraduate Research](https://uglaw.1jd.org/ugjournals/#midwest-journal-undergraduate-research)** (editorially checked 2026-12-23)
-  - Deadline in 22 days: January 15, 2027
+  - Journal articles: deadline in 22 days: January 15, 2027
+- [ ] **[Yale Historical Review](https://uglaw.1jd.org/ugjournals/#yale-historical-review)** (editorially checked 2026-12-24)
+  - Journal articles: deadline in 24 days: January 17, 2027, 11:59 p.m.
+- [ ] **[Apollon Undergraduate Journal](https://uglaw.1jd.org/ugjournals/#apollon)** (editorially checked 2026-12-24)
+  - Journal articles: deadline in 26 days: January 19, 2027 — Spring 2027 issue
 - [ ] **[Amherst College Law Review](https://uglaw.1jd.org/ugjournals/#amherst-college-law-review)** (editorially checked 2026-12-23)
-  - Deadline in 29 days: January 22, 2027, end of day
+  - Journal articles: deadline in 29 days: January 22, 2027, end of day
 - [ ] **[Meditations](https://uglaw.1jd.org/ugjournals/#meditations)** (editorially checked 2026-12-23)
-  - Deadline in 29 days: January 22, 2027
+  - Journal articles: deadline in 29 days: January 22, 2027
 - [ ] **[Prometheus Undergraduate Philosophy Journal](https://uglaw.1jd.org/ugjournals/#prometheus)** (editorially checked 2026-12-23)
   - Source check unavailable: https://prometheus.students.jh.edu/?page_id=192 (HTTP 403; manual browser check needed.)
   - Source check unavailable: https://prometheus.students.jh.edu/?page_id=241 (HTTP 403; manual browser check needed.)

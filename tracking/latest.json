@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-24T18:52:03+00:00",
+  "run_at": "2026-12-28T23:26:25+00:00",
   "published_data_url": "https://uglaw.1jd.org/ugjournals/journals.json",
   "website_sync": {
     "requested": true,
@@ -147,10 +147,13 @@
     },
     {
       "url": "https://legalresearchclub.ua.edu/journal/",
-      "status": "error",
-      "http_status": 403,
-      "detail": "HTTP 403; manual browser check needed.",
-      "change": "unavailable"
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://legalresearchclub.ua.edu/journal/",
+      "title": "The Capstone Journal of Law and Public Policy – Legal Research Club",
+      "text_characters": 1468,
+      "fingerprint": "bb3a1e1c7f2b23e70f18837d96613149fae618ffddc507e4ab46977b8818c5d8",
+      "change": "unchanged"
     },
     {
       "url": "https://legalresearchclub.ua.edu/journal/submit/",
@@ -185,9 +188,9 @@
       "http_status": 200,
       "final_url": "https://pennbioethicsjournal.com/submit/",
       "title": "Submit – Penn Bioethics Journal",
-      "text_characters": 1225,
-      "fingerprint": "540ae58f71ea77b3147f1311cc5357cef75a87e02fa85ea9acc2741079b61d80",
-      "change": "unchanged"
+      "text_characters": 1530,
+      "fingerprint": "0f7afcb804530966f697eb5f1dca275def1822b91c2b5e51f3cb5c7910e816b8",
+      "change": "changed"
     },
     {
       "url": "https://philosophy.ucla.edu/undergraduate/meditations-journal/",
@@ -336,9 +339,9 @@
       "http_status": 200,
       "final_url": "https://wp.stolaf.edu/poli-sci/pi-sigma-alpha-undergraduate-journal-of-politics/",
       "title": "Pi Sigma Alpha Undergraduate Journal of Politics – Political Science A house An old-school phone handset St. Olaf College Logo",
-      "text_characters": 3009,
-      "fingerprint": "b64eccf9b224ace2ea7c526af49adae4ed599bcbfa160cced1a1531f12df3cd1",
-      "change": "unchanged"
+      "text_characters": 3005,
+      "fingerprint": "7f1ccc17bbb4757f92b43e9ba6d19697ef4fa59ec84003d1ddab14f98fcdd114",
+      "change": "changed"
     },
     {
       "url": "https://www.apollonejournal.org/submit-your-work",
@@ -366,9 +369,9 @@
       "http_status": 200,
       "final_url": "https://www.dukeundergraduatelawreview.com/new-page-4",
       "title": "Submissions — Duke Undergraduate Law Review",
-      "text_characters": 1593,
-      "fingerprint": "066cc60a0a5eb3e9fb1c78d95c57737d85d3e3be234ef8a8da40d301a4814f48",
-      "change": "unchanged"
+      "text_characters": 1583,
+      "fingerprint": "aac266e9b0559b91e7d4ac36e0d236c7c8dd3de57f7720e6acaee455834a9b75",
+      "change": "changed"
     },
     {
       "url": "https://www.ethicajournal.com/submissions",
@@ -426,9 +429,9 @@
       "http_status": 200,
       "final_url": "https://www.ocf.berkeley.edu/~clios/submissions/",
       "title": "Submissions – Clio's Scroll",
-      "text_characters": 4024,
-      "fingerprint": "190f8cba329e7966ff4b3967a0f7a1ef2b094ec4292d994830c19f04579cf29b",
-      "change": "unchanged"
+      "text_characters": 4012,
+      "fingerprint": "38e67cbf2d07915c8492d50d46366b1b14339949fe596b8812cb33462bcb193d",
+      "change": "changed"
     },
     {
       "url": "https://www.pulj.org/",
@@ -537,7 +540,7 @@
       "name": "National Undergraduate Law Review",
       "editorially_checked": "2026-12-23",
       "reasons": [
-        "Journal articles: deadline in 7 days: December 31, 2026, 11:59 p.m. Central Time"
+        "Journal articles: deadline in 3 days: December 31, 2026, 11:59 p.m. Central Time"
       ]
     },
     {
@@ -545,7 +548,7 @@
       "name": "Waves: An Undergraduate Journal",
       "editorially_checked": "2026-12-24",
       "reasons": [
-        "Journal articles: deadline in 7 days: December 31, 2026"
+        "Journal articles: deadline in 3 days: December 31, 2026"
       ]
     },
     {
@@ -553,7 +556,7 @@
       "name": "A Priori",
       "editorially_checked": "2026-12-23",
       "reasons": [
-        "Journal articles: deadline in 9 days: January 2, 2027"
+        "Journal articles: deadline in 5 days: January 2, 2027"
       ]
     },
     {
@@ -561,7 +564,7 @@
       "name": "Stanford Law & Policy Review Undergraduate Essay Contest",
       "editorially_checked": "2026-12-24",
       "reasons": [
-        "Essay contest: deadline in 11 days: January 4, 2027, before 11:59 p.m. PST"
+        "Essay contest: deadline in 7 days: January 4, 2027, before 11:59 p.m. PST"
       ]
     },
     {
@@ -569,9 +572,8 @@
       "name": "Capstone Journal of Law and Public Policy",
       "editorially_checked": "2026-12-24",
       "reasons": [
-        "Journal articles: deadline in 17 days: January 10, 2027 — Volume X journal articles",
-        "Source check unavailable: https://legalresearchclub.ua.edu/journal/submit/ (HTTP 403; manual browser check needed.)",
-        "Source check unavailable: https://legalresearchclub.ua.edu/journal/ (HTTP 403; manual browser check needed.)"
+        "Journal articles: deadline in 13 days: January 10, 2027 — Volume X journal articles",
+        "Source check unavailable: https://legalresearchclub.ua.edu/journal/submit/ (HTTP 403; manual browser check needed.)"
       ]
     },
     {
@@ -579,7 +581,7 @@
       "name": "Foundations",
       "editorially_checked": "2026-12-23",
       "reasons": [
-        "Journal articles: deadline in 17 days: January 10, 2027"
+        "Journal articles: deadline in 13 days: January 10, 2027"
       ]
     },
     {
@@ -587,7 +589,7 @@
       "name": "Righting Wrongs: A Journal of Human Rights",
       "editorially_checked": "2026-12-23",
       "reasons": [
-        "Journal articles: deadline in 17 days: January 10, 2027"
+        "Journal articles: deadline in 13 days: January 10, 2027"
       ]
     },
     {
@@ -595,7 +597,7 @@
       "name": "Wake Forest Undergraduate Law Review",
       "editorially_checked": "2026-12-24",
       "reasons": [
-        "Law-review article proposals: deadline in 17 days: January 10, 2027, 11:59 p.m. — article proposals"
+        "Law-review article proposals: deadline in 13 days: January 10, 2027, 11:59 p.m. — article proposals"
       ]
     },
     {
@@ -603,7 +605,7 @@
       "name": "Michigan Journal of History",
       "editorially_checked": "2026-12-24",
       "reasons": [
-        "Journal articles: deadline in 22 days: January 15, 2027"
+        "Journal articles: deadline in 18 days: January 15, 2027"
       ]
     },
     {
@@ -611,7 +613,7 @@
       "name": "Midwest Journal of Undergraduate Research",
       "editorially_checked": "2026-12-23",
       "reasons": [
-        "Journal articles: deadline in 22 days: January 15, 2027"
+        "Journal articles: deadline in 18 days: January 15, 2027"
       ]
     },
     {
@@ -619,7 +621,7 @@
       "name": "Yale Historical Review",
       "editorially_checked": "2026-12-24",
       "reasons": [
-        "Journal articles: deadline in 24 days: January 17, 2027, 11:59 p.m."
+        "Journal articles: deadline in 20 days: January 17, 2027, 11:59 p.m."
       ]
     },
     {
@@ -627,7 +629,7 @@
       "name": "Apollon Undergraduate Journal",
       "editorially_checked": "2026-12-24",
       "reasons": [
-        "Journal articles: deadline in 26 days: January 19, 2027 — Spring 2027 issue"
+        "Journal articles: deadline in 22 days: January 19, 2027 — Spring 2027 issue"
       ]
     },
     {
@@ -635,7 +637,7 @@
       "name": "Amherst College Law Review",
       "editorially_checked": "2026-12-23",
       "reasons": [
-        "Journal articles: deadline in 29 days: January 22, 2027, end of day"
+        "Journal articles: deadline in 25 days: January 22, 2027, end of day"
       ]
     },
     {
@@ -643,7 +645,7 @@
       "name": "Meditations",
       "editorially_checked": "2026-12-23",
       "reasons": [
-        "Journal articles: deadline in 29 days: January 22, 2027"
+        "Journal articles: deadline in 25 days: January 22, 2027"
       ]
     },
     {
@@ -653,6 +655,38 @@
       "reasons": [
         "Source check unavailable: https://prometheus.students.jh.edu/?page_id=192 (HTTP 403; manual browser check needed.)",
         "Source check unavailable: https://prometheus.students.jh.edu/?page_id=241 (HTTP 403; manual browser check needed.)"
+      ]
+    },
+    {
+      "id": "pi-sigma-alpha-journal",
+      "name": "Pi Sigma Alpha Undergraduate Journal of Politics",
+      "editorially_checked": "2026-12-23",
+      "reasons": [
+        "Source page text changed: https://wp.stolaf.edu/poli-sci/pi-sigma-alpha-undergraduate-journal-of-politics/"
+      ]
+    },
+    {
+      "id": "clios-scroll",
+      "name": "Clio’s Scroll: The Berkeley Undergraduate History Journal",
+      "editorially_checked": "2026-12-24",
+      "reasons": [
+        "Source page text changed: https://www.ocf.berkeley.edu/~clios/submissions/"
+      ]
+    },
+    {
+      "id": "penn-bioethics-journal",
+      "name": "Penn Bioethics Journal",
+      "editorially_checked": "2026-12-24",
+      "reasons": [
+        "Source page text changed: https://pennbioethicsjournal.com/submit/"
+      ]
+    },
+    {
+      "id": "duke-undergraduate-law-review",
+      "name": "Duke Undergraduate Law Review",
+      "editorially_checked": "2026-12-24",
+      "reasons": [
+        "Source page text changed: https://www.dukeundergraduatelawreview.com/new-page-4"
       ]
     },
     {
